@@ -66,8 +66,6 @@ Fork 按 GitHub `fork` 字段单列；描述自述转载/镜像的仓库单列�
 
 ## GitHub Actions 模板
 
-校验和每周刷新模板位于 [workflows/catalog.yml](workflows/catalog.yml)。当前维护凭据没有 `workflow` scope，所以模板未写入 `.github/workflows/`，自动刷新尚未启用。
-
-有工作流写入权限后，将该文件复制为 `.github/workflows/catalog.yml` 并推送到默认分支。模板在普通 push/PR 时离线校验；每周一北京时间 09:20 或手动运行时在线刷新。刷新成功且有实际改动才提交，任何 API/测试错误都会停止推送。工作流仅向本仓库写入生成的快照与导航文件。
+校验和每周刷新工作流已启用：`.github/workflows/catalog.yml`（源模板保留在 [workflows/catalog.yml](workflows/catalog.yml)）。模板在普通 push/PR 时离线校验；每周一北京时间 09:20 或手动运行时在线刷新。刷新成功且有实际改动才提交，任何 API/测试错误都会停止推送。工作流仅向本仓库写入生成的快照与导航文件。
 
 GitHub 对长期无活动的公开仓库可能停用定时运行；工作流的最近成功记录才是实际刷新证据。

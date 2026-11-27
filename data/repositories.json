@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "Serennity007",
-  "checked_on": "2026-10-30",
+  "checked_on": "2026-11-27",
   "repositories": [
     {
       "name": "a-share-analyst",
@@ -87,7 +87,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-08-25T19:38:56Z",
-      "stars": 0,
+      "stars": 1,
       "language": null,
       "inspection": {
         "state": "content",
@@ -186,13 +186,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-30T14:53:21Z",
-      "stars": 0,
+      "pushed_at": "2026-11-27T00:46:12Z",
+      "stars": 1,
       "language": "JavaScript",
       "inspection": {
         "state": "content",
         "files": 34,
-        "tree_sha": "9d8a64463dd262ce1246d89f588fdede8e4187fb",
+        "tree_sha": "d7a976844940e199d08231d7b75693e79677be0a",
         "evidence": [
           ".demo.svg",
           "SECURITY.md",
@@ -997,7 +997,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-08-20T05:05:47Z",
-      "stars": 0,
+      "stars": 1,
       "language": null,
       "inspection": {
         "state": "content",
@@ -1117,7 +1117,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-08-20T21:37:20Z",
-      "stars": 0,
+      "stars": 1,
       "language": null,
       "inspection": {
         "state": "placeholder",
@@ -1173,13 +1173,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-08-20T05:05:51Z",
+      "pushed_at": "2026-11-23T18:47:35Z",
       "stars": 0,
       "language": null,
       "inspection": {
         "state": "content",
         "files": 32,
-        "tree_sha": "c4e77a190e47fa2014748281ac140415487f0a62",
+        "tree_sha": "b9a54e6eda7df1af69146792a61325a2fcdf0ddd",
         "evidence": [
           "SECURITY.md",
           "tools/AI工具/ai-coding-assistants.md",
@@ -1888,24 +1888,24 @@
     {
       "name": "awesome-mcp-servers",
       "url": "https://github.com/Serennity007/awesome-mcp-servers",
-      "description": "🔌 9 verified MCP servers for AI coding assistants. Cursor, Claude Code, Kimi Code configs.",
+      "description": "🔌 13 verified MCP servers for AI coding assistants. Cursor, Claude Code, Kimi Code configs.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-08-20T05:06:09Z",
+      "pushed_at": "2026-11-24T08:29:20Z",
       "stars": 1,
       "language": null,
       "inspection": {
         "state": "content",
-        "files": 32,
-        "tree_sha": "0ac62efd73b917834bca3f68278e6191b7092503",
+        "files": 37,
+        "tree_sha": "a7f43384cd178df8ef46d608d89d3b96db53270d",
         "evidence": [
           "SECURITY.md",
           "by-category/communication.md",
           "by-category/databases.md",
           "by-category/development.md",
-          "servers/context7.md"
+          "by-category/web.md"
         ],
         "readme_path": "README.md"
       }
@@ -2751,13 +2751,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-30T06:51:36Z",
-      "stars": 44,
+      "pushed_at": "2026-11-27T00:11:34Z",
+      "stars": 51,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 2599,
-        "tree_sha": "94201eec363f55c5af64c74af235d8a07cf40ce9",
+        "files": 2819,
+        "tree_sha": "910b7cf6499a19dc455dc95a35bc1ca37cdb92c5",
         "evidence": [
           "docs/LANGUAGES.md",
           "docs/LOCALIZATION-VERIFICATION.md",
@@ -3081,18 +3081,18 @@
     {
       "name": "awesome-video-creation",
       "url": "https://github.com/Serennity007/awesome-video-creation",
-      "description": "14 skills for complete video workflow - idea to script to shoot to edit to publish.",
+      "description": "15 skills for complete video workflow - idea to script to shoot to edit to publish.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-08-20T05:06:34Z",
-      "stars": 2,
+      "pushed_at": "2026-11-23T18:47:40Z",
+      "stars": 3,
       "language": null,
       "inspection": {
         "state": "content",
-        "files": 36,
-        "tree_sha": "19e12abcb54f301b050fdbea2c3e400f265db94b",
+        "files": 37,
+        "tree_sha": "4a67670cc3e355fd2c6edbcb6e0d825abb20fabf",
         "evidence": [
           ".markdownlint.json",
           "SECURITY.md",
@@ -3131,18 +3131,18 @@
     {
       "name": "awesome-video-skills",
       "url": "https://github.com/Serennity007/awesome-video-skills",
-      "description": "10 video creation skills - FFmpeg, DaVinci Resolve, subtitles, multi-platform publishing.",
+      "description": "11 video creation skills - FFmpeg, DaVinci Resolve, subtitles, multi-platform publishing.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-08-20T05:06:43Z",
+      "pushed_at": "2026-11-23T18:44:48Z",
       "stars": 0,
       "language": null,
       "inspection": {
         "state": "content",
-        "files": 30,
-        "tree_sha": "599438ef4804221a2f7ce089c3a938c34d7fcac0",
+        "files": 31,
+        "tree_sha": "ba40863cb60e213e626e69771725aa8d4d6d33f5",
         "evidence": [
           "SECURITY.md",
           "skills/发布优化/multi-platform-publish.md",
@@ -3161,13 +3161,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-08-20T05:06:47Z",
+      "pushed_at": "2026-11-23T18:41:56Z",
       "stars": 1,
       "language": null,
       "inspection": {
         "state": "content",
         "files": 34,
-        "tree_sha": "58628740f3628d8f292c9f347caa4a9acbee8b55",
+        "tree_sha": "f088bd7a69c1bf0ffe9a890b8d9167942a988082",
         "evidence": [
           "SECURITY.md",
           "skills/内容提取/chapter-generation.md",
@@ -3582,31 +3582,6 @@
         "tree_sha": "a7510fd680f596d3e1220416315d708f96ebdb14",
         "evidence": [],
         "readme_path": null
-      }
-    },
-    {
-      "name": "chatgpt-plus-china-guide",
-      "url": "https://github.com/Serennity007/chatgpt-plus-china-guide",
-      "description": "ChatGPT Plus 国内充值指南（2026）：支付宝买美区 Apple 礼品卡实测，四条路线成本与风险对比、附实测截图与自助排查",
-      "private": false,
-      "fork": false,
-      "archived": false,
-      "default_branch": "main",
-      "pushed_at": "2026-10-22T13:40:34Z",
-      "stars": 0,
-      "language": null,
-      "inspection": {
-        "state": "content",
-        "files": 11,
-        "tree_sha": "9385e84836060daef9b8a7edc9b4299bf5343522",
-        "evidence": [
-          "images/apple-id-none-step1-region.jpg",
-          "images/apple-id-none-step2-us.jpg",
-          "images/apple-id-none-step3-none.jpg",
-          "images/giftcard-step1-us-city.jpg",
-          "images/giftcard-step2-coupons.jpg"
-        ],
-        "readme_path": "README.md"
       }
     },
     {
@@ -5132,9 +5107,30 @@
       }
     },
     {
+      "name": "huachen-securities-law",
+      "url": "https://github.com/Serennity007/huachen-securities-law",
+      "description": "证券交易法律制度 · 华辰科技课堂模拟游戏",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-11-23T17:49:54Z",
+      "stars": 0,
+      "language": "HTML",
+      "inspection": {
+        "state": "content",
+        "files": 1,
+        "tree_sha": "59553333b17107e62b36339b22c425f56e147363",
+        "evidence": [
+          "index.html"
+        ],
+        "readme_path": null
+      }
+    },
+    {
       "name": "ibkr-options-assistant",
       "url": "https://github.com/Serennity007/ibkr-options-assistant",
-      "description": "Unofficial mirror of https://github.com/AlexLiu0130/ibkr-options-assistant (MIT) for personal learning; all credit to the original author. See SOURCE.md.",
+      "description": "Unofficial mirror (MIT) for personal learning; upstream unavailable as of 2026-11-27; see SOURCE.md for attribution.",
       "private": false,
       "fork": false,
       "archived": false,
@@ -5157,6 +5153,31 @@
       }
     },
     {
+      "name": "IELTS",
+      "url": "https://github.com/Serennity007/IELTS",
+      "description": "🎇 雅思讲解、资料、备考",
+      "private": false,
+      "fork": true,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-10-25T07:09:53Z",
+      "stars": 0,
+      "language": null,
+      "inspection": {
+        "state": "content",
+        "files": 12,
+        "tree_sha": "4306d3837c5af736687860cdb66684b2db4456a9",
+        "evidence": [
+          "assets/分数段解读.png",
+          "assets/分数计算.png",
+          "assets/考试当天流程图.jpg",
+          "assets/资源 1.png",
+          "assets/资源 2.png"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "ielts-master",
       "url": "https://github.com/Serennity007/ielts-master",
       "description": "📚 Comprehensive IELTS prep. Band 5 to 8+. Listening, Reading, Writing, Speaking. Bilingual CN/EN.",
@@ -5165,7 +5186,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-08-20T19:27:04Z",
-      "stars": 0,
+      "stars": 1,
       "language": "HTML",
       "inspection": {
         "state": "content",
@@ -6243,6 +6264,31 @@
       }
     },
     {
+      "name": "Pacer",
+      "url": "https://github.com/Serennity007/Pacer",
+      "description": "Native macOS app for tracking Claude Code usage — tokens, cost, rate-limit pacing, per-project breakdowns. SwiftUI + SwiftData.",
+      "private": false,
+      "fork": true,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-11-24T14:44:11Z",
+      "stars": 0,
+      "language": null,
+      "inspection": {
+        "state": "content",
+        "files": 1766,
+        "tree_sha": "362eed8127753172905e4d27092b76643c93d8c2",
+        "evidence": [
+          ".claude/skills/account-rotation/SKILL.md",
+          ".claude/skills/account-rotation/analysis/README.md",
+          ".claude/skills/account-rotation/analysis/extract.py",
+          ".claude/skills/account-rotation/analysis/queries.sql",
+          ".claude/skills/account-rotation/analysis/verify.py"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "paper-builder-system",
       "url": "https://github.com/Serennity007/paper-builder-system",
       "description": "Paper builder system (full source: Flask backend + frontend)",
@@ -6509,24 +6555,24 @@
     {
       "name": "repo-catalog",
       "url": "https://github.com/Serennity007/repo-catalog",
-      "description": "公开项目导航：351 个仓库、15 个分类，中英文入口、按用途直达工具与 Skills，附公开文件证据和可重跑更新脚本。",
+      "description": "公开项目导航：353 个仓库、15 个分类，中英文入口、按用途直达工具与 Skills，附公开文件证据和可重跑更新脚本。",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-30T03:22:31Z",
+      "pushed_at": "2026-10-30T14:58:30Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 15,
-        "tree_sha": "cc34ac254db9f946fe50f1fcffaec93a47900414",
+        "files": 22,
+        "tree_sha": "4ec3a98c1cb2b74ef2edce6798342f2cd48f94e2",
         "evidence": [
           "data/featured.json",
+          "data/projects.json",
           "data/repositories.json",
           "docs/catalog.md",
-          "docs/maintenance-2026-10-30.md",
-          "docs/maintenance.md"
+          "docs/featured-maintenance-2026-10-30.md"
         ],
         "readme_path": "README.md"
       }
@@ -6607,13 +6653,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-30T14:51:42Z",
+      "pushed_at": "2026-11-26T06:18:35Z",
       "stars": 2,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 10,
-        "tree_sha": "f705f62d59b58d1030541531ec33b31a1b2cc976",
+        "tree_sha": "b19eeaed8bef1dffd69dddf646278e6527e7a50b",
         "evidence": [
           "CONTEXT.md",
           "docs/adr/0001-language-reduction-en-zh.md",
@@ -6630,13 +6676,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-30T14:51:36Z",
+      "pushed_at": "2026-11-14T15:11:12Z",
       "stars": 2,
       "language": "HTML",
       "inspection": {
         "state": "content",
         "files": 42,
-        "tree_sha": "25392e93a4f18ea1ee523faf227ed9c9d0c93acb",
+        "tree_sha": "c13645cca7cc2075c1e59d6f1a9feb410d629354",
         "evidence": [
           "404.html",
           "assets/featured.css",
@@ -6744,7 +6790,7 @@
     {
       "name": "sun-ge-style",
       "url": "https://github.com/Serennity007/sun-ge-style",
-      "description": "",
+      "description": "孙哥体写作 Skill：413 句逐句测量提炼 7 条硬规则、3 组对照公式与 8 条自检清单，附 4 轮对抗评审验证",
       "private": false,
       "fork": false,
       "archived": false,
@@ -7184,7 +7230,7 @@
     {
       "name": "xin-gainian-writing",
       "url": "https://github.com/Serennity007/xin-gainian-writing",
-      "description": "",
+      "description": "孙割教你写小作文 Skill：10 万字一手原文蒸馏，覆盖 2008–2026 六种文体，附逐字核验语料与可复现写作方法",
       "private": false,
       "fork": false,
       "archived": false,

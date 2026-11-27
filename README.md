@@ -6,7 +6,7 @@ Find a tool by task, then browse the complete public repository index.
 
 [Profile](https://github.com/Serennity007) · [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Full index / 全量索引](docs/catalog.md) · [Maintenance / 维护说明](docs/maintenance.md)
 
-> Checked: **2026-10-30 (Asia/Shanghai)** · **351 public repositories** · 106 with files · 3 README guides · 242 placeholders · 0 empty.
+> Checked: **2026-11-27 (Asia/Shanghai)** · **353 public repositories** · 108 with files · 3 README guides · 242 placeholders · 0 empty.
 
 ## Six focus projects
 
@@ -52,24 +52,24 @@ Find a tool by task, then browse the complete public repository index.
 | [后端 · 基础设施 · 数据](docs/catalog.md#infra) | 26 | 1 |
 | [前端 · 设计 · 图形 · 视频](docs/catalog.md#frontend) | 27 | 8 |
 | [语言与运行时生态](docs/catalog.md#languages) | 19 | 0 |
-| [开发者资源索引](docs/catalog.md#resources) | 43 | 6 |
-| [其他](docs/catalog.md#other) | 18 | 6 |
+| [开发者资源索引](docs/catalog.md#resources) | 42 | 5 |
+| [其他](docs/catalog.md#other) | 19 | 7 |
 | [转载 · 镜像](docs/catalog.md#mirrors) | 16 | 16 |
-| [Fork · 上游项目](docs/catalog.md#forks) | 17 | 17 |
+| [Fork · 上游项目](docs/catalog.md#forks) | 19 | 19 |
 | [个人主页 · 导航](docs/catalog.md#home) | 2 | 2 |
 
 ## Recently updated
 
 | Project / 项目 | Pushed / 推送日期（北京时间） |
 | --- | --- |
-| [agent-trace](https://github.com/Serennity007/agent-trace) | 2026-10-30 |
-| [Serennity007-portfolio](https://github.com/Serennity007/Serennity007-portfolio) | 2026-10-30 |
-| [beiligong-ppt-skill](https://github.com/Serennity007/beiligong-ppt-skill) | 2026-10-30 |
-| [awesome-stock-quant-skills](https://github.com/Serennity007/awesome-stock-quant-skills) | 2026-10-30 |
-| [ai-commit](https://github.com/Serennity007/ai-commit) | 2026-10-30 |
-| [git-format](https://github.com/Serennity007/git-format) | 2026-10-30 |
-| [taotao-futures-research](https://github.com/Serennity007/taotao-futures-research) | 2026-10-30 |
-| [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) | 2026-10-30 |
+| [agent-trace](https://github.com/Serennity007/agent-trace) | 2026-11-27 |
+| [awesome-stock-quant-skills](https://github.com/Serennity007/awesome-stock-quant-skills) | 2026-11-27 |
+| [awesome-mcp-servers](https://github.com/Serennity007/awesome-mcp-servers) | 2026-11-24 |
+| [awesome-video-creation](https://github.com/Serennity007/awesome-video-creation) | 2026-11-24 |
+| [awesome-dev-tools](https://github.com/Serennity007/awesome-dev-tools) | 2026-11-24 |
+| [awesome-video-skills](https://github.com/Serennity007/awesome-video-skills) | 2026-11-24 |
+| [awesome-video-to-text](https://github.com/Serennity007/awesome-video-to-text) | 2026-11-24 |
+| [huachen-securities-law](https://github.com/Serennity007/huachen-securities-law) | 2026-11-24 |
 
 ## Update and verify
 

@@ -2,7 +2,7 @@
 
 [导航首页](../README.zh-CN.md) · [English](../README.md) · [分类规则与维护](maintenance.md) · [维护优先级](lifecycle.md)
 
-核对日期：2026-10-30（北京时间）。共 351 个公开仓库；在页面内搜索仓库名即可定位。
+核对日期：2026-11-27（北京时间）。共 353 个公开仓库；在页面内搜索仓库名即可定位。
 
 ✅ 含文件内容 · 📖 README 文档库 · 🟡 占位 · ⚪ 空仓库；🔗 Fork · 🪞 自述转载。文件数不代表功能已验证。
 
@@ -168,7 +168,7 @@
 | [awesome-creative-skills](https://github.com/Serennity007/awesome-creative-skills) | ✅ 文件内容 | 按需 / On demand | 10 AI skills - movie posters, album covers, logos, film emulation, character design. |
 | [awesome-devops-skills](https://github.com/Serennity007/awesome-devops-skills) | ✅ 文件内容 | 按需 / On demand | 12 DevOps skills - CI/CD, Docker, Kubernetes, AWS, Terraform, monitoring. |
 | [awesome-interview-skills](https://github.com/Serennity007/awesome-interview-skills) | ✅ 文件内容 | 按需 / On demand | 14 skills to land your FAANG job - algorithms, system design, behavioral, salary negotiation. |
-| [awesome-mcp-servers](https://github.com/Serennity007/awesome-mcp-servers) | ✅ 文件内容 | 按需 / On demand | 🔌 9 verified MCP servers for AI coding assistants. Cursor, Claude Code, Kimi Code configs. |
+| [awesome-mcp-servers](https://github.com/Serennity007/awesome-mcp-servers) | ✅ 文件内容 | 按需 / On demand | 🔌 13 verified MCP servers for AI coding assistants. Cursor, Claude Code, Kimi Code configs. |
 | [awesome-portfolio-skills](https://github.com/Serennity007/awesome-portfolio-skills) | ✅ 文件内容 | 按需 / On demand | AI skills for creating resumes and portfolios |
 | [awesome-prompts](https://github.com/Serennity007/awesome-prompts) | ✅ 文件内容 | 按需 / On demand | 💡 285+ tested AI prompts for developers, creators. ChatGPT, Claude, Cursor prompts. |
 | [awesome-research-skills](https://github.com/Serennity007/awesome-research-skills) | ✅ 文件内容 | 按需 / On demand | AI skills for research and scientific figures |
@@ -176,7 +176,7 @@
 | [awesome-skills](https://github.com/Serennity007/awesome-skills) | ✅ 文件内容 | 按需 / On demand | 12 research AI skills - LaTeX papers, statistical analysis, literature review, conference submission. |
 | [awesome-startup-skills](https://github.com/Serennity007/awesome-startup-skills) | ✅ 文件内容 | 按需 / On demand | 12 skills for founders - MVP, growth hacking, fundraising, scaling to 1M users. |
 | [awesome-video-prompts](https://github.com/Serennity007/awesome-video-prompts) | ✅ 文件内容 | 按需 / On demand | 200+ video generation prompts for Sora, Runway, Pika, Kling. Copy, paste, create. |
-| [awesome-video-skills](https://github.com/Serennity007/awesome-video-skills) | ✅ 文件内容 | 按需 / On demand | 10 video creation skills - FFmpeg, DaVinci Resolve, subtitles, multi-platform publishing. |
+| [awesome-video-skills](https://github.com/Serennity007/awesome-video-skills) | ✅ 文件内容 | 按需 / On demand | 11 video creation skills - FFmpeg, DaVinci Resolve, subtitles, multi-platform publishing. |
 | [awesome-writing-skills](https://github.com/Serennity007/awesome-writing-skills) | ✅ 文件内容 | 按需 / On demand | 12 writing skills - SEO blog, email marketing, sales copy, academic writing. |
 | [open-source-llm-guide](https://github.com/Serennity007/open-source-llm-guide) | ✅ 文件内容 | 按需 / On demand | Run LLMs on your own hardware. 10 guides from setup to production deployment. |
 | [ai-doc](https://github.com/Serennity007/ai-doc) | 🟡 占位 | 待评估 / Pending | AI generates documentation from code comments |
@@ -295,7 +295,7 @@
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
-| [awesome-video-creation](https://github.com/Serennity007/awesome-video-creation) | ✅ 文件内容 | 按需 / On demand | 14 skills for complete video workflow - idea to script to shoot to edit to publish. |
+| [awesome-video-creation](https://github.com/Serennity007/awesome-video-creation) | ✅ 文件内容 | 按需 / On demand | 15 skills for complete video workflow - idea to script to shoot to edit to publish. |
 | [awesome-video-to-text](https://github.com/Serennity007/awesome-video-to-text) | ✅ 文件内容 | 按需 / On demand | 12 skills to turn videos into text - transcription, notes, subtitles, summaries. |
 | [beijing-food-map](https://github.com/Serennity007/beijing-food-map) | ✅ 文件内容 | 按需 / On demand | 🗺️ 京城黔味地图 · 演示版静态站点：在北京地图上发现与记录贵州菜及西南风味餐馆（数据均为合成测试数据） |
 | [beijing-food-map-workspace](https://github.com/Serennity007/beijing-food-map-workspace) | ✅ 文件内容 | 按需 / On demand | 🗺️ 京城黔味地图 · 工作副本快照：可运行源码 + 交接文档 + 过程文档存档 + 作品图（不含 node_modules、构建产物与任何凭据） |
@@ -355,7 +355,7 @@
 
 ## 开发者资源索引
 
-43 个仓库。
+42 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
@@ -364,7 +364,6 @@
 | [awesome-developer-games](https://github.com/Serennity007/awesome-developer-games) | ✅ 文件内容 | 按需 / On demand | Awesome awesome-developer-games collection |
 | [awesome-geo](https://github.com/Serennity007/awesome-geo) | ✅ 文件内容 | 按需 / On demand | The definitive guide to GEO - get your content recommended by AI search engines |
 | [awesome-tech-podcasts](https://github.com/Serennity007/awesome-tech-podcasts) | ✅ 文件内容 | 按需 / On demand | Awesome awesome-tech-podcasts collection |
-| [chatgpt-plus-china-guide](https://github.com/Serennity007/chatgpt-plus-china-guide) | ✅ 文件内容 | 按需 / On demand | ChatGPT Plus 国内充值指南（2026）：支付宝买美区 Apple 礼品卡实测，四条路线成本与风险对比、附实测截图与自助排查 |
 | [awesome-chatgpt-plugins](https://github.com/Serennity007/awesome-chatgpt-plugins) | 🟡 占位 | 待评估 / Pending | Best ChatGPT plugins |
 | [awesome-chrome-extensions](https://github.com/Serennity007/awesome-chrome-extensions) | 🟡 占位 | 待评估 / Pending | Best Chrome extensions for developers |
 | [awesome-crypto-tools](https://github.com/Serennity007/awesome-crypto-tools) | 🟡 占位 | 待评估 / Pending | Cryptography tools |
@@ -407,16 +406,17 @@
 
 ## 其他
 
-18 个仓库。
+19 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
 | [ad-blocker](https://github.com/Serennity007/ad-blocker) | ✅ 文件内容 | 按需 / On demand | Ad Blocker Extension |
 | [build-your-own-x-cn](https://github.com/Serennity007/build-your-own-x-cn) | ✅ 文件内容 | 按需 / On demand | Build tech from scratch - 10 hands-on tutorials (OS, DB, compiler, blockchain). Chinese version. |
 | [github-stars-analysis](https://github.com/Serennity007/github-stars-analysis) | ✅ 文件内容 | 按需 / On demand | Data-driven analysis of GitHub star trends - what makes repos go viral. |
+| [huachen-securities-law](https://github.com/Serennity007/huachen-securities-law) | ✅ 文件内容 | 按需 / On demand | 证券交易法律制度 · 华辰科技课堂模拟游戏 |
 | [my-dotfiles](https://github.com/Serennity007/my-dotfiles) | ✅ 文件内容 | 按需 / On demand | Developer environment configs - Zsh, Git, VS Code, Neovim, Tmux. |
-| [sun-ge-style](https://github.com/Serennity007/sun-ge-style) | ✅ 文件内容 | 按需 / On demand | — |
-| [xin-gainian-writing](https://github.com/Serennity007/xin-gainian-writing) | ✅ 文件内容 | 按需 / On demand | — |
+| [sun-ge-style](https://github.com/Serennity007/sun-ge-style) | ✅ 文件内容 | 按需 / On demand | 孙哥体写作 Skill：413 句逐句测量提炼 7 条硬规则、3 组对照公式与 8 条自检清单，附 4 轮对抗评审验证 |
+| [xin-gainian-writing](https://github.com/Serennity007/xin-gainian-writing) | ✅ 文件内容 | 按需 / On demand | 孙割教你写小作文 Skill：10 万字一手原文蒸馏，覆盖 2008–2026 六种文体，附逐字核验语料与可复现写作方法 |
 | [dns-lookup](https://github.com/Serennity007/dns-lookup) | 🟡 占位 | 待评估 / Pending | DNS lookup tool |
 | [env-manager](https://github.com/Serennity007/env-manager) | 🟡 占位 | 待评估 / Pending | Environment variable manager |
 | [ip-lookup](https://github.com/Serennity007/ip-lookup) | 🟡 占位 | 待评估 / Pending | IP address lookup tool |
@@ -446,7 +446,7 @@
 | [bitsoul-stock-skill](https://github.com/Serennity007/bitsoul-stock-skill) | ✅ 文件内容 · 🪞 | 参考 / Reference | Unofficial mirror of https://github.com/BitSoulTech/BitSoulStockSkill (Apache-2.0) for personal learning; all credit to the original author. See SOURCE.md. |
 | [claude-trading-skills](https://github.com/Serennity007/claude-trading-skills) | ✅ 文件内容 · 🪞 | 参考 / Reference | Unofficial mirror of https://github.com/tradermonty/claude-trading-skills (MIT) for personal learning; all credit to the original author. See SOURCE.md. |
 | [claude-trading-skills-67](https://github.com/Serennity007/claude-trading-skills-67) | ✅ 文件内容 · 🪞 | 参考 / Reference | Unofficial mirror of https://github.com/agiprolabs/claude-trading-skills (MIT) for personal learning; all credit to the original author. See SOURCE.md. |
-| [ibkr-options-assistant](https://github.com/Serennity007/ibkr-options-assistant) | ✅ 文件内容 · 🪞 | 参考 / Reference | Unofficial mirror of https://github.com/AlexLiu0130/ibkr-options-assistant (MIT) for personal learning; all credit to the original author. See SOURCE.md. |
+| [ibkr-options-assistant](https://github.com/Serennity007/ibkr-options-assistant) | ✅ 文件内容 · 🪞 | 参考 / Reference | Unofficial mirror (MIT) for personal learning; upstream unavailable as of 2026-11-27; see SOURCE.md for attribution. |
 | [invest-skill](https://github.com/Serennity007/invest-skill) | ✅ 文件内容 · 🪞 | 参考 / Reference | Unofficial mirror of https://github.com/yennanliu/InvestSkill (MIT) for personal learning; all credit to the original author. See SOURCE.md. |
 | [qmt-trading-skill](https://github.com/Serennity007/qmt-trading-skill) | ✅ 文件内容 · 🪞 | 参考 / Reference | Unofficial mirror of https://github.com/atorber/qmt-trading-skill (MIT) for personal learning; all credit to the original author. See SOURCE.md. |
 | [serenity-stock-choke](https://github.com/Serennity007/serenity-stock-choke) | ✅ 文件内容 · 🪞 | 参考 / Reference | Unofficial mirror of https://github.com/fadewalk/serenity-stock-choke (MIT) for personal learning; all credit to the original author. See SOURCE.md. |
@@ -459,7 +459,7 @@
 
 ## Fork · 上游项目
 
-17 个仓库。
+19 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
@@ -473,9 +473,11 @@
 | [codeburn](https://github.com/Serennity007/codeburn) | ✅ 文件内容 · 🔗 | 参考 / Reference | Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn |
 | [daily_stock_analysis-1](https://github.com/Serennity007/daily_stock_analysis-1) | ✅ 文件内容 · 🔗 | 参考 / Reference | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notif |
 | [GhostTrack](https://github.com/Serennity007/GhostTrack) | ✅ 文件内容 · 🔗 | 参考 / Reference | GhostTrack Console &amp; Atlas: public resource research on Windows, Android and the web. DNS, RDAP, TLS and public profiles, with health observations, snapshot comparison, paced batch |
+| [IELTS](https://github.com/Serennity007/IELTS) | ✅ 文件内容 · 🔗 | 参考 / Reference | 🎇 雅思讲解、资料、备考 |
 | [MoneyPrinterTurbo](https://github.com/Serennity007/MoneyPrinterTurbo) | ✅ 文件内容 · 🔗 | 参考 / Reference | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. |
 | [MyIELTS](https://github.com/Serennity007/MyIELTS) | ✅ 文件内容 · 🔗 | 参考 / Reference | 全套IELTS雅思资料及备考日程计划 （雅思考试相关资料包括推荐课程视频链接&amp;笔记&amp;文档&amp;刷题网站&amp;作文批改+口语串题prompt&amp;IELTS评分表）这里的计划对受众的基本假设是基础一般，不要求高分的理工科学生，平时有一定的英文阅读和写作经验且不打算裸考，总分要求6.0~7.5，小分相应不低于5~6 |
 | [OpenBB](https://github.com/Serennity007/OpenBB) | ✅ 文件内容 · 🔗 | 参考 / Reference | Open Data Platform for analysts, quants and AI agents. |
+| [Pacer](https://github.com/Serennity007/Pacer) | ✅ 文件内容 · 🔗 | 参考 / Reference | Native macOS app for tracking Claude Code usage — tokens, cost, rate-limit pacing, per-project breakdowns. SwiftUI + SwiftData. |
 | [qlib](https://github.com/Serennity007/qlib) | ✅ 文件内容 · 🔗 | 参考 / Reference | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML mode |
 | [skills](https://github.com/Serennity007/skills) | ✅ 文件内容 · 🔗 | 参考 / Reference | Skills for Real Engineers. Straight from my .agents directory. |
 | [weekly](https://github.com/Serennity007/weekly) | ✅ 文件内容 · 🔗 | 参考 / Reference | 科技爱好者周刊，每周五发布 |
@@ -489,5 +491,5 @@
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
-| [repo-catalog](https://github.com/Serennity007/repo-catalog) | ✅ 文件内容 | 按需 / On demand | 公开项目导航：351 个仓库、15 个分类，中英文入口、按用途直达工具与 Skills，附公开文件证据和可重跑更新脚本。 |
+| [repo-catalog](https://github.com/Serennity007/repo-catalog) | ✅ 文件内容 | 按需 / On demand | 公开项目导航：353 个仓库、15 个分类，中英文入口、按用途直达工具与 Skills，附公开文件证据和可重跑更新脚本。 |
 | [Serennity007](https://github.com/Serennity007/Serennity007) | ✅ 文件内容 | 按需 / On demand | BIT M.S. student &#124; 1 KSEM paper (CCF-C) &#124; AI Skills, full-stack apps and developer tools |
