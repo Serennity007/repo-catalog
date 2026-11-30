@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "Serennity007",
-  "checked_on": "2026-11-27",
+  "checked_on": "2026-11-30",
   "repositories": [
     {
       "name": "a-share-analyst",
@@ -36,13 +36,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-25T17:27:16Z",
+      "pushed_at": "2026-11-29T16:37:53Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 66,
-        "tree_sha": "41b97259356342179c0a6825a5cfae586cc24d24",
+        "tree_sha": "8d50a45537b217d146312d46baa0d5d3368bdb63",
         "evidence": [
           "CORE-MANIFEST.json",
           "SKILL.md",
@@ -186,13 +186,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-27T00:46:12Z",
+      "pushed_at": "2026-11-27T06:06:01Z",
       "stars": 1,
       "language": "JavaScript",
       "inspection": {
         "state": "content",
-        "files": 34,
-        "tree_sha": "d7a976844940e199d08231d7b75693e79677be0a",
+        "files": 43,
+        "tree_sha": "4a19ac8a37b4c7681b8687dfd9c2b7e03611a66e",
         "evidence": [
           ".demo.svg",
           "SECURITY.md",
@@ -261,13 +261,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-30T03:45:40Z",
+      "pushed_at": "2026-11-27T05:57:15Z",
       "stars": 1,
       "language": "JavaScript",
       "inspection": {
         "state": "content",
         "files": 28,
-        "tree_sha": "bb0910688da1b15741e1d608f9d96fc8e4e32e50",
+        "tree_sha": "5942cbfb5b3a80c82c34b27b4ad85c0d5af5cccd",
         "evidence": [
           ".npmignore",
           "SECURITY.md",
@@ -1173,13 +1173,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-23T18:47:35Z",
+      "pushed_at": "2026-11-27T10:33:35Z",
       "stars": 0,
       "language": null,
       "inspection": {
         "state": "content",
         "files": 32,
-        "tree_sha": "b9a54e6eda7df1af69146792a61325a2fcdf0ddd",
+        "tree_sha": "5d31b289244cef5d184e3c3a2dd60a753c19c56d",
         "evidence": [
           "SECURITY.md",
           "tools/AI工具/ai-coding-assistants.md",
@@ -1888,18 +1888,18 @@
     {
       "name": "awesome-mcp-servers",
       "url": "https://github.com/Serennity007/awesome-mcp-servers",
-      "description": "🔌 13 verified MCP servers for AI coding assistants. Cursor, Claude Code, Kimi Code configs.",
+      "description": "🔌 14 verified MCP servers for AI coding assistants. Cursor, Claude Code, Kimi Code configs.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-24T08:29:20Z",
+      "pushed_at": "2026-11-27T10:35:32Z",
       "stars": 1,
       "language": null,
       "inspection": {
         "state": "content",
-        "files": 37,
-        "tree_sha": "a7f43384cd178df8ef46d608d89d3b96db53270d",
+        "files": 38,
+        "tree_sha": "f3f703d1878ee687633f4005fad985bb053c31ee",
         "evidence": [
           "SECURITY.md",
           "by-category/communication.md",
@@ -2751,13 +2751,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-27T00:11:34Z",
-      "stars": 51,
+      "pushed_at": "2026-11-30T09:54:28Z",
+      "stars": 52,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 2819,
-        "tree_sha": "910b7cf6499a19dc455dc95a35bc1ca37cdb92c5",
+        "files": 2864,
+        "tree_sha": "591fbaea87f4df410ce6aad26d29711e0f47b449",
         "evidence": [
           "docs/LANGUAGES.md",
           "docs/LOCALIZATION-VERIFICATION.md",
@@ -3086,13 +3086,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-23T18:47:40Z",
+      "pushed_at": "2026-11-27T10:37:52Z",
       "stars": 3,
       "language": null,
       "inspection": {
         "state": "content",
         "files": 37,
-        "tree_sha": "4a67670cc3e355fd2c6edbcb6e0d825abb20fabf",
+        "tree_sha": "2b987c3f21499aa90fef29974b515c963dda6cdc",
         "evidence": [
           ".markdownlint.json",
           "SECURITY.md",
@@ -3136,19 +3136,19 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-23T18:44:48Z",
+      "pushed_at": "2026-11-27T10:36:43Z",
       "stars": 0,
       "language": null,
       "inspection": {
         "state": "content",
-        "files": 31,
-        "tree_sha": "ba40863cb60e213e626e69771725aa8d4d6d33f5",
+        "files": 32,
+        "tree_sha": "5614b28d6f9e43c56e1e37ce3e047d66ebb855df",
         "evidence": [
+          ".markdownlint.json",
           "SECURITY.md",
           "skills/发布优化/multi-platform-publish.md",
           "skills/发布优化/youtube-optimization.md",
-          "skills/字幕处理/subtitle-generation.md",
-          "skills/字幕处理/translation-subtitles.md"
+          "skills/字幕处理/subtitle-generation.md"
         ],
         "readme_path": "README.md"
       }
@@ -3161,13 +3161,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-23T18:41:56Z",
+      "pushed_at": "2026-11-27T10:37:49Z",
       "stars": 1,
       "language": null,
       "inspection": {
         "state": "content",
         "files": 34,
-        "tree_sha": "f088bd7a69c1bf0ffe9a890b8d9167942a988082",
+        "tree_sha": "4f4dd8ba1eb5d92546a1d07d72ca310009a17fda",
         "evidence": [
           "SECURITY.md",
           "skills/内容提取/chapter-generation.md",
@@ -4579,13 +4579,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-25T17:26:42Z",
+      "pushed_at": "2026-11-29T16:38:01Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 66,
-        "tree_sha": "1a366c4ec77121ab6fc5753d4f5c29b13168634d",
+        "tree_sha": "16a3245c341fef5f272d8f858f94f72720a695df",
         "evidence": [
           "CORE-MANIFEST.json",
           "SKILL.md",
@@ -4749,13 +4749,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-25T17:27:01Z",
+      "pushed_at": "2026-11-29T16:37:58Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 68,
-        "tree_sha": "daffced895b2709d1c8dfc9590d327ea370727ac",
+        "tree_sha": "551b461ccd6d9c9f7ef437f212176e430d0d13a0",
         "evidence": [
           "CORE-MANIFEST.json",
           "SKILL.md",
@@ -4919,13 +4919,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-30T03:45:35Z",
+      "pushed_at": "2026-11-27T05:53:21Z",
       "stars": 0,
       "language": "JavaScript",
       "inspection": {
         "state": "content",
-        "files": 23,
-        "tree_sha": "6b2c995a5a7eae893cfd7298cb938ac5db47e808",
+        "files": 24,
+        "tree_sha": "6ab5750a5e6b1f849d59309da6c34a3710e0812b",
         "evidence": [
           "SECURITY.md",
           "bin/cli.js",
@@ -5026,13 +5026,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-25T17:26:27Z",
+      "pushed_at": "2026-11-29T16:38:04Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 59,
-        "tree_sha": "9b6f281e0e96e3916485f70526ffdf24bae2275a",
+        "tree_sha": "c24e12c3b887835474c3d6914e211923bed12a9e",
         "evidence": [
           "CORE-MANIFEST.json",
           "SKILL.md",
@@ -5114,15 +5114,16 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-23T17:49:54Z",
+      "pushed_at": "2026-11-29T16:35:01Z",
       "stars": 0,
       "language": "HTML",
       "inspection": {
         "state": "content",
-        "files": 1,
-        "tree_sha": "59553333b17107e62b36339b22c425f56e147363",
+        "files": 2,
+        "tree_sha": "5c7efdb9fa33d5289226c5b9418e736529bfe615",
         "evidence": [
-          "index.html"
+          "index.html",
+          "tests/judge-transaction.test.mjs"
         ],
         "readme_path": null
       }
@@ -6296,13 +6297,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-11T13:48:08Z",
+      "pushed_at": "2026-11-27T10:22:09Z",
       "stars": 1,
       "language": "JavaScript",
       "inspection": {
         "state": "content",
         "files": 158,
-        "tree_sha": "8d61a65579f80665a95e7685bddb67744e71c7ab",
+        "tree_sha": "f191e0a259866b69c5a380b570fdfd1a824ba4ed",
         "evidence": [
           "DEPLOY.md",
           "Dockerfile",
@@ -6346,13 +6347,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-30T02:25:28Z",
+      "pushed_at": "2026-11-27T10:22:02Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 17,
-        "tree_sha": "fb365b2960b71205385c14621ac91757f033b19b",
+        "tree_sha": "4a8c23b8f63e05db11439a2e2ff9255d2298d07f",
         "evidence": [
           "SKILL.md",
           "references/pitfalls.md",
@@ -6560,13 +6561,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-30T14:58:30Z",
+      "pushed_at": "2026-11-27T05:52:14Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 22,
-        "tree_sha": "4ec3a98c1cb2b74ef2edce6798342f2cd48f94e2",
+        "files": 23,
+        "tree_sha": "828a5a21a9b27719c7d2c81ac782be0dac766892",
         "evidence": [
           "data/featured.json",
           "data/projects.json",
@@ -6653,7 +6654,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-26T06:18:35Z",
+      "pushed_at": "2026-11-30T05:35:30Z",
       "stars": 2,
       "language": "Python",
       "inspection": {
@@ -6676,13 +6677,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-14T15:11:12Z",
+      "pushed_at": "2026-11-27T10:22:06Z",
       "stars": 2,
       "language": "HTML",
       "inspection": {
         "state": "content",
         "files": 42,
-        "tree_sha": "c13645cca7cc2075c1e59d6f1a9feb410d629354",
+        "tree_sha": "d100136a717eac45962e4d688b3515b1a28d07c0",
         "evidence": [
           "404.html",
           "assets/featured.css",
@@ -6808,6 +6809,31 @@
           "corpus/timeline-tweets-raw.json",
           "corpus/我的女友景甜-原文.md",
           "corpus/日常推文对照样本.md"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
+      "name": "super-qoder",
+      "url": "https://github.com/Serennity007/super-qoder",
+      "description": "Qoder 每日 Credits 自动领取 + 桌面端增强插件（多账号/主题/模型/注入侧边栏）",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-11-29T07:55:04Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 37,
+        "tree_sha": "c7045296b9341ae684385777e7e887e8df418974",
+        "evidence": [
+          "RELEASE_NOTES.md",
+          "claim_now.cmd",
+          "docs/panel.png",
+          "docs/tools.png",
+          "install.ps1"
         ],
         "readme_path": "README.md"
       }
@@ -7109,13 +7135,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-08-30T01:18:25Z",
+      "pushed_at": "2026-11-27T05:52:13Z",
       "stars": 0,
       "language": "JavaScript",
       "inspection": {
         "state": "content",
         "files": 27,
-        "tree_sha": "4299cc0bf81d39d1e833a1e3af39690735fe6f86",
+        "tree_sha": "230684dff89311bcd1b4b13f3606c25eb70e0328",
         "evidence": [
           ".npmignore",
           "SECURITY.md",

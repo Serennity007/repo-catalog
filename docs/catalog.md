@@ -2,7 +2,7 @@
 
 [导航首页](../README.zh-CN.md) · [English](../README.md) · [分类规则与维护](maintenance.md) · [维护优先级](lifecycle.md)
 
-核对日期：2026-11-27（北京时间）。共 353 个公开仓库；在页面内搜索仓库名即可定位。
+核对日期：2026-11-30（北京时间）。共 354 个公开仓库；在页面内搜索仓库名即可定位。
 
 ✅ 含文件内容 · 📖 README 文档库 · 🟡 占位 · ⚪ 空仓库；🔗 Fork · 🪞 自述转载。文件数不代表功能已验证。
 
@@ -168,7 +168,7 @@
 | [awesome-creative-skills](https://github.com/Serennity007/awesome-creative-skills) | ✅ 文件内容 | 按需 / On demand | 10 AI skills - movie posters, album covers, logos, film emulation, character design. |
 | [awesome-devops-skills](https://github.com/Serennity007/awesome-devops-skills) | ✅ 文件内容 | 按需 / On demand | 12 DevOps skills - CI/CD, Docker, Kubernetes, AWS, Terraform, monitoring. |
 | [awesome-interview-skills](https://github.com/Serennity007/awesome-interview-skills) | ✅ 文件内容 | 按需 / On demand | 14 skills to land your FAANG job - algorithms, system design, behavioral, salary negotiation. |
-| [awesome-mcp-servers](https://github.com/Serennity007/awesome-mcp-servers) | ✅ 文件内容 | 按需 / On demand | 🔌 13 verified MCP servers for AI coding assistants. Cursor, Claude Code, Kimi Code configs. |
+| [awesome-mcp-servers](https://github.com/Serennity007/awesome-mcp-servers) | ✅ 文件内容 | 按需 / On demand | 🔌 14 verified MCP servers for AI coding assistants. Cursor, Claude Code, Kimi Code configs. |
 | [awesome-portfolio-skills](https://github.com/Serennity007/awesome-portfolio-skills) | ✅ 文件内容 | 按需 / On demand | AI skills for creating resumes and portfolios |
 | [awesome-prompts](https://github.com/Serennity007/awesome-prompts) | ✅ 文件内容 | 按需 / On demand | 💡 285+ tested AI prompts for developers, creators. ChatGPT, Claude, Cursor prompts. |
 | [awesome-research-skills](https://github.com/Serennity007/awesome-research-skills) | ✅ 文件内容 | 按需 / On demand | AI skills for research and scientific figures |
@@ -406,7 +406,7 @@
 
 ## 其他
 
-19 个仓库。
+20 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
@@ -416,6 +416,7 @@
 | [huachen-securities-law](https://github.com/Serennity007/huachen-securities-law) | ✅ 文件内容 | 按需 / On demand | 证券交易法律制度 · 华辰科技课堂模拟游戏 |
 | [my-dotfiles](https://github.com/Serennity007/my-dotfiles) | ✅ 文件内容 | 按需 / On demand | Developer environment configs - Zsh, Git, VS Code, Neovim, Tmux. |
 | [sun-ge-style](https://github.com/Serennity007/sun-ge-style) | ✅ 文件内容 | 按需 / On demand | 孙哥体写作 Skill：413 句逐句测量提炼 7 条硬规则、3 组对照公式与 8 条自检清单，附 4 轮对抗评审验证 |
+| [super-qoder](https://github.com/Serennity007/super-qoder) | ✅ 文件内容 | 按需 / On demand | Qoder 每日 Credits 自动领取 + 桌面端增强插件（多账号/主题/模型/注入侧边栏） |
 | [xin-gainian-writing](https://github.com/Serennity007/xin-gainian-writing) | ✅ 文件内容 | 按需 / On demand | 孙割教你写小作文 Skill：10 万字一手原文蒸馏，覆盖 2008–2026 六种文体，附逐字核验语料与可复现写作方法 |
 | [dns-lookup](https://github.com/Serennity007/dns-lookup) | 🟡 占位 | 待评估 / Pending | DNS lookup tool |
 | [env-manager](https://github.com/Serennity007/env-manager) | 🟡 占位 | 待评估 / Pending | Environment variable manager |
