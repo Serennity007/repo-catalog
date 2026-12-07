@@ -2,7 +2,7 @@
 
 [导航首页](../README.zh-CN.md) · [English](../README.md) · [分类规则与维护](maintenance.md) · [维护优先级](lifecycle.md)
 
-核对日期：2026-11-30（北京时间）。共 354 个公开仓库；在页面内搜索仓库名即可定位。
+核对日期：2026-12-07（北京时间）。共 355 个公开仓库；在页面内搜索仓库名即可定位。
 
 ✅ 含文件内容 · 📖 README 文档库 · 🟡 占位 · ⚪ 空仓库；🔗 Fork · 🪞 自述转载。文件数不代表功能已验证。
 
@@ -295,7 +295,7 @@
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
-| [awesome-video-creation](https://github.com/Serennity007/awesome-video-creation) | ✅ 文件内容 | 按需 / On demand | 15 skills for complete video workflow - idea to script to shoot to edit to publish. |
+| [awesome-video-creation](https://github.com/Serennity007/awesome-video-creation) | ✅ 文件内容 | 按需 / On demand | 15 production skills and 12 curated collections (205 verified links) for the whole video workflow - idea, script, shoot, generate, edit, publish. |
 | [awesome-video-to-text](https://github.com/Serennity007/awesome-video-to-text) | ✅ 文件内容 | 按需 / On demand | 12 skills to turn videos into text - transcription, notes, subtitles, summaries. |
 | [beijing-food-map](https://github.com/Serennity007/beijing-food-map) | ✅ 文件内容 | 按需 / On demand | 🗺️ 京城黔味地图 · 演示版静态站点：在北京地图上发现与记录贵州菜及西南风味餐馆（数据均为合成测试数据） |
 | [beijing-food-map-workspace](https://github.com/Serennity007/beijing-food-map-workspace) | ✅ 文件内容 | 按需 / On demand | 🗺️ 京城黔味地图 · 工作副本快照：可运行源码 + 交接文档 + 过程文档存档 + 作品图（不含 node_modules、构建产物与任何凭据） |
@@ -406,7 +406,7 @@
 
 ## 其他
 
-20 个仓库。
+21 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
@@ -415,8 +415,9 @@
 | [github-stars-analysis](https://github.com/Serennity007/github-stars-analysis) | ✅ 文件内容 | 按需 / On demand | Data-driven analysis of GitHub star trends - what makes repos go viral. |
 | [huachen-securities-law](https://github.com/Serennity007/huachen-securities-law) | ✅ 文件内容 | 按需 / On demand | 证券交易法律制度 · 华辰科技课堂模拟游戏 |
 | [my-dotfiles](https://github.com/Serennity007/my-dotfiles) | ✅ 文件内容 | 按需 / On demand | Developer environment configs - Zsh, Git, VS Code, Neovim, Tmux. |
+| [pure-ai-proofs](https://github.com/Serennity007/pure-ai-proofs) | ✅ 文件内容 | 按需 / On demand | Pure AI proofs (Lean 4.36, zero Mathlib, zero sorry): Fermat's little theorem, infinitude of primes p=1 (mod 3) and p=1 (mod 4), p=3 (mod 4), irrationality of sqrt(p), fundamental  |
 | [sun-ge-style](https://github.com/Serennity007/sun-ge-style) | ✅ 文件内容 | 按需 / On demand | 孙哥体写作 Skill：413 句逐句测量提炼 7 条硬规则、3 组对照公式与 8 条自检清单，附 4 轮对抗评审验证 |
-| [super-qoder](https://github.com/Serennity007/super-qoder) | ✅ 文件内容 | 按需 / On demand | Qoder 每日 Credits 自动领取 + 桌面端增强插件（多账号/主题/模型/注入侧边栏） |
+| [super-qoder](https://github.com/Serennity007/super-qoder) | ✅ 文件内容 | 按需 / On demand | Qoder 每天 100 Credits 自动领取 + 桌面增强（托盘常驻 / 侧边栏注入 / 多账号 / 主题） |
 | [xin-gainian-writing](https://github.com/Serennity007/xin-gainian-writing) | ✅ 文件内容 | 按需 / On demand | 孙割教你写小作文 Skill：10 万字一手原文蒸馏，覆盖 2008–2026 六种文体，附逐字核验语料与可复现写作方法 |
 | [dns-lookup](https://github.com/Serennity007/dns-lookup) | 🟡 占位 | 待评估 / Pending | DNS lookup tool |
 | [env-manager](https://github.com/Serennity007/env-manager) | 🟡 占位 | 待评估 / Pending | Environment variable manager |

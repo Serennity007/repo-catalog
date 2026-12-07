@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "Serennity007",
-  "checked_on": "2026-11-30",
+  "checked_on": "2026-12-07",
   "repositories": [
     {
       "name": "a-share-analyst",
@@ -87,7 +87,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-08-25T19:38:56Z",
-      "stars": 1,
+      "stars": 2,
       "language": null,
       "inspection": {
         "state": "content",
@@ -2751,13 +2751,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-30T09:54:28Z",
-      "stars": 52,
+      "pushed_at": "2026-12-07T09:27:38Z",
+      "stars": 51,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 2864,
-        "tree_sha": "591fbaea87f4df410ce6aad26d29711e0f47b449",
+        "files": 2931,
+        "tree_sha": "111fc122edd66c4596b0dc1885ebe20194e8587e",
         "evidence": [
           "docs/LANGUAGES.md",
           "docs/LOCALIZATION-VERIFICATION.md",
@@ -3081,24 +3081,24 @@
     {
       "name": "awesome-video-creation",
       "url": "https://github.com/Serennity007/awesome-video-creation",
-      "description": "15 skills for complete video workflow - idea to script to shoot to edit to publish.",
+      "description": "15 production skills and 12 curated collections (205 verified links) for the whole video workflow - idea, script, shoot, generate, edit, publish.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-27T10:37:52Z",
+      "pushed_at": "2026-12-02T14:50:37Z",
       "stars": 3,
-      "language": null,
+      "language": "JavaScript",
       "inspection": {
         "state": "content",
-        "files": 37,
-        "tree_sha": "2b987c3f21499aa90fef29974b515c963dda6cdc",
+        "files": 58,
+        "tree_sha": "84f102a1df86e1888efddc05df07bb8cd48198a7",
         "evidence": [
           ".markdownlint.json",
+          ".pipeline.svg",
           "SECURITY.md",
-          "skills/audio/music-and-sfx.md",
-          "skills/audio/voiceover-production.md",
-          "skills/creative-planning/content-strategy.md"
+          "collections/README.md",
+          "collections/ai-video-models.md"
         ],
         "readme_path": "README.md"
       }
@@ -6428,6 +6428,31 @@
       }
     },
     {
+      "name": "pure-ai-proofs",
+      "url": "https://github.com/Serennity007/pure-ai-proofs",
+      "description": "Pure AI proofs (Lean 4.36, zero Mathlib, zero sorry): Fermat's little theorem, infinitude of primes p=1 (mod 3) and p=1 (mod 4), p=3 (mod 4), irrationality of sqrt(p), fundamental theorem of arithmetic, Cantor's theorem. 1707 lines, 36 axiom-audited theorems, proof-term-extracted lemma DAG.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-11-30T16:41:13Z",
+      "stars": 0,
+      "language": "Lean",
+      "inspection": {
+        "state": "content",
+        "files": 31,
+        "tree_sha": "d8c6bbcf8c74823a50e103c74e7b0b315f25028d",
+        "evidence": [
+          "AGENT-BRIEF.md",
+          "Proofs.lean",
+          "Proofs/Basic.lean",
+          "Proofs/Cantor.lean",
+          "Proofs/Congruence.lean"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "python-template",
       "url": "https://github.com/Serennity007/python-template",
       "description": "Python project template",
@@ -6561,13 +6586,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-27T05:52:14Z",
+      "pushed_at": "2026-11-30T09:56:19Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 23,
-        "tree_sha": "828a5a21a9b27719c7d2c81ac782be0dac766892",
+        "tree_sha": "9976ee4b715ef41828faaefe30066248c37408e1",
         "evidence": [
           "data/featured.json",
           "data/projects.json",
@@ -6654,7 +6679,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-30T05:35:30Z",
+      "pushed_at": "2026-12-07T05:38:03Z",
       "stars": 2,
       "language": "Python",
       "inspection": {
@@ -6816,24 +6841,24 @@
     {
       "name": "super-qoder",
       "url": "https://github.com/Serennity007/super-qoder",
-      "description": "Qoder 每日 Credits 自动领取 + 桌面端增强插件（多账号/主题/模型/注入侧边栏）",
+      "description": "Qoder 每天 100 Credits 自动领取 + 桌面增强（托盘常驻 / 侧边栏注入 / 多账号 / 主题）",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-29T07:55:04Z",
+      "pushed_at": "2026-12-03T14:04:57Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 37,
-        "tree_sha": "c7045296b9341ae684385777e7e887e8df418974",
+        "files": 42,
+        "tree_sha": "2f41faaa0069924862b321d654b797f7c7f31765",
         "evidence": [
           "RELEASE_NOTES.md",
           "claim_now.cmd",
-          "docs/panel.png",
-          "docs/tools.png",
-          "install.ps1"
+          "docs/contest/1-home.png",
+          "docs/contest/2-full.png",
+          "docs/contest/3-mobile.png"
         ],
         "readme_path": "README.md"
       }
