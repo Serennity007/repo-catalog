@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "Serennity007",
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-12",
   "repositories": [
     {
       "name": "a-share-analyst",
@@ -535,6 +535,56 @@
       }
     },
     {
+      "name": "awesome-agent-interview",
+      "url": "https://github.com/Serennity007/awesome-agent-interview",
+      "description": "🔥 Agent 八股文 · 242 questions · 162 curated repos · 64 papers · 14 system designs. Chinese answers + follow-ups + roadmap. Stop memorizing, start passing.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T11:25:21Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 48,
+        "tree_sha": "cc9fa451ba4882d4a3431b15d2355ade1af520b2",
+        "evidence": [
+          "CITATION.cff",
+          "SECURITY.md",
+          "data/curation.psv",
+          "data/repos.json",
+          "data/repos_meta.json"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
+      "name": "awesome-agent-security",
+      "url": "https://github.com/Serennity007/awesome-agent-security",
+      "description": "🔥 Agent security · 65 repos, 33 papers, 60+ red-team tests. Prompt injection, MCP, tool poisoning, guardrails, sandboxing. Break it, then defend it.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T12:40:25Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 26,
+        "tree_sha": "fe8dab632c3b923ad89638ef919d7b70d5aecda7",
+        "evidence": [
+          "CITATION.cff",
+          "SECURITY.md",
+          "data/curation.psv",
+          "data/repos.json",
+          "data/repos_meta.json"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "awesome-agent-skills",
       "url": "https://github.com/Serennity007/awesome-agent-skills",
       "description": "🤖 精选的 AI Agent Skills 列表，适用于 Cursor、Claude Code、GitHub Copilot 等 AI 编程工具",
@@ -610,6 +660,29 @@
       }
     },
     {
+      "name": "awesome-ai-browser-automation",
+      "url": "https://github.com/Serennity007/awesome-ai-browser-automation",
+      "description": "A verified, bilingual list of AI browser automation tools: web agents, computer use, cloud browsers, MCP and benchmarks.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T12:49:17Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 10,
+        "tree_sha": "2c0aa8b8a6a259dc8749ea70f331af6adaafb351",
+        "evidence": [
+          "docs/prompts.md",
+          "link-check.tsv",
+          "scripts/check_links.py"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "awesome-ai-coding",
       "url": "https://github.com/Serennity007/awesome-ai-coding",
       "description": "Best AI coding tools and assistants",
@@ -648,6 +721,29 @@
       }
     },
     {
+      "name": "awesome-ai-excel",
+      "url": "https://github.com/Serennity007/awesome-ai-excel",
+      "description": "51 AI tools for Excel, CSV and reports - verified links, free-tier labels, bilingual EN/ZH.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T12:49:12Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 10,
+        "tree_sha": "6e5f55f967aaa230b03d6f96477ef0615d5ef949",
+        "evidence": [
+          "docs/prompts.md",
+          "link-check.tsv",
+          "scripts/check_links.py"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "awesome-ai-image",
       "url": "https://github.com/Serennity007/awesome-ai-image",
       "description": "Best AI image generation tools",
@@ -663,6 +759,29 @@
         "files": 2,
         "tree_sha": "527b5b188224126a2f5fc466c2e1f29883a3dfa4",
         "evidence": [],
+        "readme_path": "README.md"
+      }
+    },
+    {
+      "name": "awesome-ai-job-search",
+      "url": "https://github.com/Serennity007/awesome-ai-job-search",
+      "description": "46 verified AI tools for resumes, ATS, JD matching and interviews - bilingual, risk-labelled, no pay-to-play.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T12:49:14Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 10,
+        "tree_sha": "04d4748c19ca51ed63db762964a392962a722fbc",
+        "evidence": [
+          "docs/prompts.md",
+          "link-check.tsv",
+          "scripts/check_links.py"
+        ],
         "readme_path": "README.md"
       }
     },
@@ -708,6 +827,29 @@
         "tree_sha": "bdfd3d3173dbaa1d6d7cc7fe0b9952e8a30b7ec4",
         "evidence": [],
         "readme_path": null
+      }
+    },
+    {
+      "name": "awesome-ai-slides",
+      "url": "https://github.com/Serennity007/awesome-ai-slides",
+      "description": "58 checked AI presentation tools, Chinese-first apps and open-source slide stacks - free tiers, forms and prompts.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T12:49:09Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 10,
+        "tree_sha": "82690ac7b930217973d006a2a6a54e4f2e9c19a1",
+        "evidence": [
+          "docs/prompts.md",
+          "link-check.tsv",
+          "scripts/check_links.py"
+        ],
+        "readme_path": "README.md"
       }
     },
     {
@@ -1033,6 +1175,31 @@
       }
     },
     {
+      "name": "awesome-cs-fundamentals",
+      "url": "https://github.com/Serennity007/awesome-cs-fundamentals",
+      "description": "💻 CS fundamentals · 68 repos, 100 questions, 12-week roadmap. OS, networks, databases, algorithms, system design. Pass the interview, keep the job.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T12:40:32Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 25,
+        "tree_sha": "2c5dd5907fc0beb9597d6014603e365f2e84949e",
+        "evidence": [
+          "CITATION.cff",
+          "SECURITY.md",
+          "data/curation.psv",
+          "data/repos.json",
+          "data/repos_meta.json"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "awesome-ctf",
       "url": "https://github.com/Serennity007/awesome-ctf",
       "description": "CTF resources and tools",
@@ -1068,6 +1235,31 @@
         "tree_sha": "ae26b16a43d79a9858e1087b628c191b2baa338b",
         "evidence": [],
         "readme_path": null
+      }
+    },
+    {
+      "name": "awesome-cybersecurity",
+      "url": "https://github.com/Serennity007/awesome-cybersecurity",
+      "description": "🛡️ Cybersecurity · 72 repos, 30+ labs, 12-week roadmap. Web, binary, cloud, AD, blue team, CTF. Learn offense, build defense, stay legal.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T12:40:35Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 26,
+        "tree_sha": "be2ee787c8f613d36d2be93f41851a0ef4ecbd2a",
+        "evidence": [
+          "CITATION.cff",
+          "SECURITY.md",
+          "data/curation.psv",
+          "data/repos.json",
+          "data/repos_meta.json"
+        ],
+        "readme_path": "README.md"
       }
     },
     {
@@ -2751,13 +2943,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T09:27:38Z",
+      "pushed_at": "2026-12-12T07:40:26Z",
       "stars": 51,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 2931,
-        "tree_sha": "111fc122edd66c4596b0dc1885ebe20194e8587e",
+        "files": 2961,
+        "tree_sha": "98ac2d46f10c906b0b7d7a743e91eef77248c9fc",
         "evidence": [
           "docs/LANGUAGES.md",
           "docs/LOCALIZATION-VERIFICATION.md",
@@ -6586,19 +6778,44 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-30T09:56:19Z",
+      "pushed_at": "2026-12-07T09:54:42Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 23,
-        "tree_sha": "9976ee4b715ef41828faaefe30066248c37408e1",
+        "tree_sha": "d47b963121bc7e158efed15bbbdeeca44be3076c",
         "evidence": [
           "data/featured.json",
           "data/projects.json",
           "data/repositories.json",
           "docs/catalog.md",
           "docs/featured-maintenance-2026-10-30.md"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
+      "name": "resume",
+      "url": "https://github.com/Serennity007/resume",
+      "description": "Resume of Liang Zhengtao — AI research, LLM agents, RAG. One-page PDF + printable HTML + JSON, 中文 / English / 日本語.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-12T11:20:03Z",
+      "stars": 0,
+      "language": "HTML",
+      "inspection": {
+        "state": "content",
+        "files": 13,
+        "tree_sha": "9f6c90e4e410d0a3eec222c2e651cc5fcbdeed8b",
+        "evidence": [
+          "data/resume.json",
+          "index.html",
+          "resume.pdf",
+          "scripts/build.py",
+          "styles.css"
         ],
         "readme_path": "README.md"
       }
@@ -6655,7 +6872,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-10-11T08:20:57Z",
-      "stars": 1,
+      "stars": 2,
       "language": "TypeScript",
       "inspection": {
         "state": "content",
@@ -6679,13 +6896,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T05:38:03Z",
+      "pushed_at": "2026-12-12T12:40:58Z",
       "stars": 2,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 10,
-        "tree_sha": "b19eeaed8bef1dffd69dddf646278e6527e7a50b",
+        "tree_sha": "a77f9e4983c3de8049f4d616c07b847973747e3e",
         "evidence": [
           "CONTEXT.md",
           "docs/adr/0001-language-reduction-en-zh.md",
@@ -6846,19 +7063,19 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-03T14:04:57Z",
+      "pushed_at": "2026-12-08T11:54:37Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 42,
-        "tree_sha": "2f41faaa0069924862b321d654b797f7c7f31765",
+        "files": 43,
+        "tree_sha": "8094a34e437282f295f0389eb1814c510aaf6d12",
         "evidence": [
+          "HANDOVER.md",
           "RELEASE_NOTES.md",
           "claim_now.cmd",
           "docs/contest/1-home.png",
-          "docs/contest/2-full.png",
-          "docs/contest/3-mobile.png"
+          "docs/contest/2-full.png"
         ],
         "readme_path": "README.md"
       }

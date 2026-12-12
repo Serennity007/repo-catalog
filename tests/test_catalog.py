@@ -59,7 +59,7 @@ class EvidenceTests(unittest.TestCase):
             self.assertEqual([r['name'] for r in catalog.all_repos()], ['public'])
 
     def test_specific_groups_win_over_generic_ai(self):
-        for name, expected in [('ai-coding-picks', 'reading'), ('ai-commit', 'cli'), ('xss-audit-desktop', 'security'), ('taotao-futures-research', 'markets'), ('paper-zh-translation', 'research')]:
+        for name, expected in [('ai-coding-picks', 'reading'), ('ai-commit', 'cli'), ('xss-audit-desktop', 'security'), ('taotao-futures-research', 'markets'), ('paper-zh-translation', 'research'), ('awesome-ai-slides', 'ai-lists'), ('awesome-ai-excel', 'ai-lists'), ('awesome-ai-job-search', 'ai-lists'), ('awesome-ai-browser-automation', 'ai-lists')]:
             self.assertEqual(catalog.group_for({'name': name, 'description': '', 'fork': False}), expected)
 
     def test_forks_and_mirrors_keep_provenance(self):
@@ -99,7 +99,7 @@ class SnapshotTests(unittest.TestCase):
     def test_category_links_have_targets(self):
         outputs = catalog.render(self.snapshot)
         import re
-        for anchor in re.findall(r'docs/catalog.md#([a-z]+)', outputs['README.md']):
+        for anchor in re.findall(r'docs/catalog.md#([a-z][a-z-]*)', outputs['README.md']):
             self.assertIn(f'<a id="{anchor}"></a>', outputs['docs/catalog.md'])
 
     def test_recent_dates_use_beijing_time(self):
