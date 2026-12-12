@@ -6,7 +6,7 @@ Find a tool by task, then browse the complete public repository index.
 
 [Profile](https://github.com/Serennity007) · [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Full index / 全量索引](docs/catalog.md) · [Maintenance / 维护说明](docs/maintenance.md)
 
-> Checked: **2026-12-07 (Asia/Shanghai)** · **355 public repositories** · 110 with files · 3 README guides · 242 placeholders · 0 empty.
+> Checked: **2026-12-12 (Asia/Shanghai)** · **364 public repositories** · 119 with files · 3 README guides · 242 placeholders · 0 empty.
 
 ## Six focus projects
 
@@ -44,15 +44,16 @@ Find a tool by task, then browse the complete public repository index.
 | --- | ---: | ---: |
 | [股票 · 期货 · 量化](docs/catalog.md#markets) | 9 | 8 |
 | [Obsidian · RSS · 精选阅读](docs/catalog.md#reading) | 7 | 7 |
-| [安全 · 审计 · 逆向](docs/catalog.md#security) | 12 | 2 |
+| [安全 · 审计 · 逆向](docs/catalog.md#security) | 14 | 4 |
 | [科研 · 论文 · 演示文稿](docs/catalog.md#research) | 7 | 7 |
+| [AI 工具清单 · 精选合集](docs/catalog.md#ai-lists) | 4 | 4 |
 | [命令行与 npm 工具](docs/catalog.md#cli) | 65 | 6 |
-| [AI 编码 · Agent · Skills](docs/catalog.md#agents) | 40 | 20 |
+| [AI 编码 · Agent · Skills](docs/catalog.md#agents) | 41 | 21 |
 | [学习路线 · 速查表 · 备考](docs/catalog.md#learning) | 43 | 3 |
 | [后端 · 基础设施 · 数据](docs/catalog.md#infra) | 26 | 1 |
-| [前端 · 设计 · 图形 · 视频](docs/catalog.md#frontend) | 27 | 8 |
+| [前端 · 设计 · 图形 · 视频](docs/catalog.md#frontend) | 28 | 9 |
 | [语言与运行时生态](docs/catalog.md#languages) | 19 | 0 |
-| [开发者资源索引](docs/catalog.md#resources) | 42 | 5 |
+| [开发者资源索引](docs/catalog.md#resources) | 43 | 6 |
 | [其他](docs/catalog.md#other) | 21 | 9 |
 | [转载 · 镜像](docs/catalog.md#mirrors) | 16 | 16 |
 | [Fork · 上游项目](docs/catalog.md#forks) | 19 | 19 |
@@ -62,14 +63,14 @@ Find a tool by task, then browse the complete public repository index.
 
 | Project / 项目 | Pushed / 推送日期（北京时间） |
 | --- | --- |
-| [awesome-stock-quant-skills](https://github.com/Serennity007/awesome-stock-quant-skills) | 2026-12-07 |
-| [super-qoder](https://github.com/Serennity007/super-qoder) | 2026-12-03 |
-| [awesome-video-creation](https://github.com/Serennity007/awesome-video-creation) | 2026-12-02 |
-| [pure-ai-proofs](https://github.com/Serennity007/pure-ai-proofs) | 2026-12-01 |
-| [gold-research-skill](https://github.com/Serennity007/gold-research-skill) | 2026-11-30 |
-| [crude-oil-research-skill](https://github.com/Serennity007/crude-oil-research-skill) | 2026-11-30 |
-| [ec-shipping-research-skill](https://github.com/Serennity007/ec-shipping-research-skill) | 2026-11-30 |
-| [a-share-index-research-skill](https://github.com/Serennity007/a-share-index-research-skill) | 2026-11-30 |
+| [awesome-ai-browser-automation](https://github.com/Serennity007/awesome-ai-browser-automation) | 2026-12-12 |
+| [awesome-ai-job-search](https://github.com/Serennity007/awesome-ai-job-search) | 2026-12-12 |
+| [awesome-ai-excel](https://github.com/Serennity007/awesome-ai-excel) | 2026-12-12 |
+| [awesome-ai-slides](https://github.com/Serennity007/awesome-ai-slides) | 2026-12-12 |
+| [awesome-cybersecurity](https://github.com/Serennity007/awesome-cybersecurity) | 2026-12-12 |
+| [awesome-cs-fundamentals](https://github.com/Serennity007/awesome-cs-fundamentals) | 2026-12-12 |
+| [awesome-agent-security](https://github.com/Serennity007/awesome-agent-security) | 2026-12-12 |
+| [awesome-agent-interview](https://github.com/Serennity007/awesome-agent-interview) | 2026-12-12 |
 
 ## Update and verify
 

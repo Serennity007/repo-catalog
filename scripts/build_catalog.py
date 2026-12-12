@@ -24,6 +24,7 @@ GROUPS = [
     ('reading', 'Obsidian · RSS · 精选阅读', r'obsidian|rss|picks|vault|sync|note|feishu-finance'),
     ('security', '安全 · 审计 · 逆向', r'xss|security|cyber|bug-bounty|ctf|forensic|exploit|hacking|malware|osint|pentest|reverse|vuln|ghosttrack'),
     ('research', '科研 · 论文 · 演示文稿', r'paper|research-figure|scientific-figure|beiligong|ppt|origin-figure|citation'),
+    ('ai-lists', 'AI 工具清单 · 精选合集', r'^awesome-ai-(slides|excel|job-search|browser-automation)$'),
     ('cli', '命令行与 npm 工具', r'^cli-|^git-|^ai-commit$|^vibe-check$|^agent-trace$|^token-meter$|-cli$|toml-validator|base64|calculator|color-picker|cron-parser|csv-parser|diff-viewer|hash-generator|http-client|json-|lorem|markdown-preview|password-gen|uuid|weather|file-converter|dim-light'),
     ('agents', 'AI 编码 · Agent · Skills', r'agent|skill|prompt|cursor|claude|copilot|llm|^ai-|awesome-ai|mcp-|npm-audit'),
     ('learning', '学习路线 · 速查表 · 备考', r'^learn-|cheatsheet|ielts|exam|guizhou|leetcode|roadmap|myielts|study|graduation'),

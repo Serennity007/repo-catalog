@@ -2,7 +2,7 @@
 
 [导航首页](../README.zh-CN.md) · [English](../README.md) · [分类规则与维护](maintenance.md) · [维护优先级](lifecycle.md)
 
-核对日期：2026-12-07（北京时间）。共 355 个公开仓库；在页面内搜索仓库名即可定位。
+核对日期：2026-12-12（北京时间）。共 364 个公开仓库；在页面内搜索仓库名即可定位。
 
 ✅ 含文件内容 · 📖 README 文档库 · 🟡 占位 · ⚪ 空仓库；🔗 Fork · 🪞 自述转载。文件数不代表功能已验证。
 
@@ -44,10 +44,12 @@
 
 ## 安全 · 审计 · 逆向
 
-12 个仓库。
+14 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
+| [awesome-agent-security](https://github.com/Serennity007/awesome-agent-security) | ✅ 文件内容 | 按需 / On demand | 🔥 Agent security · 65 repos, 33 papers, 60+ red-team tests. Prompt injection, MCP, tool poisoning, guardrails, sandboxing. Break it, then defend it. |
+| [awesome-cybersecurity](https://github.com/Serennity007/awesome-cybersecurity) | ✅ 文件内容 | 按需 / On demand | 🛡️ Cybersecurity · 72 repos, 30+ labs, 12-week roadmap. Web, binary, cloud, AD, blue team, CTF. Learn offense, build defense, stay legal. |
 | [awesome-security-skills](https://github.com/Serennity007/awesome-security-skills) | ✅ 文件内容 | 按需 / On demand | 12 cybersecurity skills - OWASP Top 10, penetration testing, code audit, Burp Suite. |
 | [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) | ✅ 文件内容 | 重点 / Focus | Source-code security review in a bilingual Windows desktop app and CLI: public GitHub imports, JS/TS/Python AST flow evidence, local triage, HTML/SARIF reports, and optional AI rev |
 | [awesome-bug-bounty](https://github.com/Serennity007/awesome-bug-bounty) | 🟡 占位 | 待评估 / Pending | Bug bounty resources |
@@ -76,6 +78,19 @@
 | [paper-grill](https://github.com/Serennity007/paper-grill) | ✅ 文件内容 | 按需 / On demand | Honest paper review skills - NeurIPS, ICML, ICLR, ACL, CVPR review styles |
 | [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) | ✅ 文件内容 | 重点 / Focus | 论文 PDF 中文翻译 Skill：行级坐标抽段、逐页译成 JSON、原框位写回，双栏/图表/公式位置不动，附 13 个排版坑清单与端到端自检。 |
 | [ppt-tools](https://github.com/Serennity007/ppt-tools) | ✅ 文件内容 | 按需 / On demand | Python tools for PowerPoint automation — inspect, check, create, export, fix, transform PPTX files |
+
+<a id="ai-lists"></a>
+
+## AI 工具清单 · 精选合集
+
+4 个仓库。
+
+| 仓库 | 内容状态 | 维护优先级 | 说明 |
+| --- | --- | --- | --- |
+| [awesome-ai-browser-automation](https://github.com/Serennity007/awesome-ai-browser-automation) | ✅ 文件内容 | 按需 / On demand | A verified, bilingual list of AI browser automation tools: web agents, computer use, cloud browsers, MCP and benchmarks. |
+| [awesome-ai-excel](https://github.com/Serennity007/awesome-ai-excel) | ✅ 文件内容 | 按需 / On demand | 51 AI tools for Excel, CSV and reports - verified links, free-tier labels, bilingual EN/ZH. |
+| [awesome-ai-job-search](https://github.com/Serennity007/awesome-ai-job-search) | ✅ 文件内容 | 按需 / On demand | 46 verified AI tools for resumes, ATS, JD matching and interviews - bilingual, risk-labelled, no pay-to-play. |
+| [awesome-ai-slides](https://github.com/Serennity007/awesome-ai-slides) | ✅ 文件内容 | 按需 / On demand | 58 checked AI presentation tools, Chinese-first apps and open-source slide stacks - free tiers, forms and prompts. |
 
 <a id="cli"></a>
 
@@ -155,12 +170,13 @@
 
 ## AI 编码 · Agent · Skills
 
-40 个仓库。
+41 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
 | [ai-agent-architectures](https://github.com/Serennity007/ai-agent-architectures) | ✅ 文件内容 | 按需 / On demand | Awesome ai-agent-architectures project |
 | [ai-review](https://github.com/Serennity007/ai-review) | ✅ 文件内容 | 按需 / On demand | AI code review CLI. No API key. Rule-based analysis. npx ai-review |
+| [awesome-agent-interview](https://github.com/Serennity007/awesome-agent-interview) | ✅ 文件内容 | 按需 / On demand | 🔥 Agent 八股文 · 242 questions · 162 curated repos · 64 papers · 14 system designs. Chinese answers + follow-ups + roadmap. Stop memorizing, start passing. |
 | [awesome-ai-agents](https://github.com/Serennity007/awesome-ai-agents) | ✅ 文件内容 | 按需 / On demand | 🤖 12 skills for building production AI agents. LangChain, AutoGPT, CrewAI patterns. |
 | [awesome-ai-alignment](https://github.com/Serennity007/awesome-ai-alignment) | ✅ 文件内容 | 按需 / On demand | 12 AI safety and alignment skills - RLHF, red teaming, multimodal safety, evaluation |
 | [awesome-ai-rules](https://github.com/Serennity007/awesome-ai-rules) | ✅ 文件内容 | 按需 / On demand | 🧠 20 production AI coding rules for Cursor, Claude Code, Kimi Code, Copilot. Copy-paste config. |
@@ -291,7 +307,7 @@
 
 ## 前端 · 设计 · 图形 · 视频
 
-27 个仓库。
+28 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
@@ -301,6 +317,7 @@
 | [beijing-food-map-workspace](https://github.com/Serennity007/beijing-food-map-workspace) | ✅ 文件内容 | 按需 / On demand | 🗺️ 京城黔味地图 · 工作副本快照：可运行源码 + 交接文档 + 过程文档存档 + 作品图（不含 node_modules、构建产物与任何凭据） |
 | [blog](https://github.com/Serennity007/blog) | ✅ 文件内容 | 按需 / On demand | Technical blog posts about AI, developer tools, and open source. |
 | [paper-builder-system](https://github.com/Serennity007/paper-builder-system) | ✅ 文件内容 | 按需 / On demand | Paper builder system (full source: Flask backend + frontend) |
+| [resume](https://github.com/Serennity007/resume) | ✅ 文件内容 | 按需 / On demand | Resume of Liang Zhengtao — AI research, LLM agents, RAG. One-page PDF + printable HTML + JSON, 中文 / English / 日本語. |
 | [Serennity007-portfolio](https://github.com/Serennity007/Serennity007-portfolio) | ✅ 文件内容 | 按需 / On demand | 梁正涛 &#124; 北京理工大学硕士在读 &#124; KSEM（CCF-C）会议论文 1 篇 &#124; 代表项目与中英文简历 |
 | [student-progress-demo](https://github.com/Serennity007/student-progress-demo) | ✅ 文件内容 | 按需 / On demand | Study progress tracking system demo (Flask + SQLite + vanilla JS) |
 | [awesome-adobe-xd](https://github.com/Serennity007/awesome-adobe-xd) | 🟡 占位 | 待评估 / Pending | Best Adobe XD resources |
@@ -355,11 +372,12 @@
 
 ## 开发者资源索引
 
-42 个仓库。
+43 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
 | [awesome-chinese-developer-tools](https://github.com/Serennity007/awesome-chinese-developer-tools) | ✅ 文件内容 | 按需 / On demand | Chinese developer tools - 8 categories covering dev, cloud, AI, design, collaboration. |
+| [awesome-cs-fundamentals](https://github.com/Serennity007/awesome-cs-fundamentals) | ✅ 文件内容 | 按需 / On demand | 💻 CS fundamentals · 68 repos, 100 questions, 12-week roadmap. OS, networks, databases, algorithms, system design. Pass the interview, keep the job. |
 | [awesome-dev-tools](https://github.com/Serennity007/awesome-dev-tools) | ✅ 文件内容 | 按需 / On demand | 50+ developer tools organized by category - terminal, editors, AI, productivity, design. |
 | [awesome-developer-games](https://github.com/Serennity007/awesome-developer-games) | ✅ 文件内容 | 按需 / On demand | Awesome awesome-developer-games collection |
 | [awesome-geo](https://github.com/Serennity007/awesome-geo) | ✅ 文件内容 | 按需 / On demand | The definitive guide to GEO - get your content recommended by AI search engines |
