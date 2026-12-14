@@ -6,7 +6,7 @@
 
 [Profile](https://github.com/Serennity007) · [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Full index / 全量索引](docs/catalog.md) · [Maintenance / 维护说明](docs/maintenance.md)
 
-> 核对日期：**2026-12-12（北京时间）** · **364 个公开仓库** · 119 个含文件内容 · 3 个 README 文档库 · 242 个占位 · 0 个空仓库。
+> 核对日期：**2026-12-14（北京时间）** · **364 个公开仓库** · 119 个含文件内容 · 3 个 README 文档库 · 242 个占位 · 0 个空仓库。
 
 ## 六个重点项目
 
@@ -63,14 +63,14 @@
 
 | Project / 项目 | Pushed / 推送日期（北京时间） |
 | --- | --- |
+| [awesome-stock-quant-skills](https://github.com/Serennity007/awesome-stock-quant-skills) | 2026-12-14 |
+| [awesome-video-creation](https://github.com/Serennity007/awesome-video-creation) | 2026-12-13 |
 | [awesome-ai-browser-automation](https://github.com/Serennity007/awesome-ai-browser-automation) | 2026-12-12 |
 | [awesome-ai-job-search](https://github.com/Serennity007/awesome-ai-job-search) | 2026-12-12 |
 | [awesome-ai-excel](https://github.com/Serennity007/awesome-ai-excel) | 2026-12-12 |
 | [awesome-ai-slides](https://github.com/Serennity007/awesome-ai-slides) | 2026-12-12 |
 | [awesome-cybersecurity](https://github.com/Serennity007/awesome-cybersecurity) | 2026-12-12 |
 | [awesome-cs-fundamentals](https://github.com/Serennity007/awesome-cs-fundamentals) | 2026-12-12 |
-| [awesome-agent-security](https://github.com/Serennity007/awesome-agent-security) | 2026-12-12 |
-| [awesome-agent-interview](https://github.com/Serennity007/awesome-agent-interview) | 2026-12-12 |
 
 ## 更新与校验
 
