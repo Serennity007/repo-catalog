@@ -2,7 +2,7 @@
 
 [导航首页](../README.zh-CN.md) · [English](../README.md) · [分类规则与维护](maintenance.md) · [维护优先级](lifecycle.md)
 
-核对日期：2026-12-21（北京时间）。共 364 个公开仓库；在页面内搜索仓库名即可定位。
+核对日期：2026-12-26（北京时间）。共 366 个公开仓库；在页面内搜索仓库名即可定位。
 
 ✅ 含文件内容 · 📖 README 文档库 · 🟡 占位 · ⚪ 空仓库；🔗 Fork · 🪞 自述转载。文件数不代表功能已验证。
 
@@ -67,13 +67,12 @@
 
 ## 科研 · 论文 · 演示文稿
 
-7 个仓库。
+6 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
 | [awesome-research-figures](https://github.com/Serennity007/awesome-research-figures) | ✅ 文件内容 | 按需 / On demand | 12 skills for publication-quality figures - matplotlib, ggplot2, TikZ, draw.io. |
 | [awesome-scientific-figures](https://github.com/Serennity007/awesome-scientific-figures) | ✅ 文件内容 | 按需 / On demand | AI skills for research and scientific figures |
-| [beiligong-ppt-skill](https://github.com/Serennity007/beiligong-ppt-skill) | ✅ 文件内容 | 重点 / Focus | PPT 批量改造 Skill：白底深字、标题分层、字号分级放大与实测回退、院标与目录重排 |
 | [guizhou-exam-papers](https://github.com/Serennity007/guizhou-exam-papers) | ✅ 文件内容 | 按需 / On demand | Guizhou exam papers - physics, math, chemistry, English. Free for students. |
 | [paper-grill](https://github.com/Serennity007/paper-grill) | ✅ 文件内容 | 按需 / On demand | Honest paper review skills - NeurIPS, ICML, ICLR, ACL, CVPR review styles |
 | [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) | ✅ 文件内容 | 重点 / Focus | 论文 PDF 中文翻译 Skill：行级坐标抽段、逐页译成 JSON、原框位写回，双栏/图表/公式位置不动，附 13 个排版坑清单与端到端自检。 |
@@ -170,13 +169,15 @@
 
 ## AI 编码 · Agent · Skills
 
-41 个仓库。
+43 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
 | [ai-agent-architectures](https://github.com/Serennity007/ai-agent-architectures) | ✅ 文件内容 | 按需 / On demand | Awesome ai-agent-architectures project |
 | [ai-review](https://github.com/Serennity007/ai-review) | ✅ 文件内容 | 按需 / On demand | AI code review CLI. No API key. Rule-based analysis. npx ai-review |
+| [awesome-agent-evals](https://github.com/Serennity007/awesome-agent-evals) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to LLM agent benchmarks, evaluation frameworks and observability tools. 38 entries, 8 tests. |
 | [awesome-agent-interview](https://github.com/Serennity007/awesome-agent-interview) | ✅ 文件内容 | 按需 / On demand | 🔥 Agent 八股文 · 242 questions · 162 curated repos · 64 papers · 14 system designs. Chinese answers + follow-ups + roadmap. Stop memorizing, start passing. |
+| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | ✅ 文件内容 | 重点 / Focus | Curated bilingual map of agent memory layers, temporal knowledge graphs, benchmarks and foundational papers. 29 entries, 8 tests. |
 | [awesome-ai-agents](https://github.com/Serennity007/awesome-ai-agents) | ✅ 文件内容 | 按需 / On demand | 🤖 12 skills for building production AI agents. LangChain, AutoGPT, CrewAI patterns. |
 | [awesome-ai-alignment](https://github.com/Serennity007/awesome-ai-alignment) | ✅ 文件内容 | 按需 / On demand | 12 AI safety and alignment skills - RLHF, red teaming, multimodal safety, evaluation |
 | [awesome-ai-rules](https://github.com/Serennity007/awesome-ai-rules) | ✅ 文件内容 | 按需 / On demand | 🧠 20 production AI coding rules for Cursor, Claude Code, Kimi Code, Copilot. Copy-paste config. |
@@ -317,8 +318,8 @@
 | [beijing-food-map-workspace](https://github.com/Serennity007/beijing-food-map-workspace) | ✅ 文件内容 | 按需 / On demand | 🗺️ 京城黔味地图 · 工作副本快照：可运行源码 + 交接文档 + 过程文档存档 + 作品图（不含 node_modules、构建产物与任何凭据） |
 | [blog](https://github.com/Serennity007/blog) | ✅ 文件内容 | 按需 / On demand | Technical blog posts about AI, developer tools, and open source. |
 | [paper-builder-system](https://github.com/Serennity007/paper-builder-system) | ✅ 文件内容 | 按需 / On demand | Paper builder system (full source: Flask backend + frontend) |
-| [resume](https://github.com/Serennity007/resume) | ✅ 文件内容 | 按需 / On demand | Resume of Liang Zhengtao — AI research, LLM agents, RAG. One-page PDF + printable HTML + JSON, 中文 / English / 日本語. |
-| [Serennity007-portfolio](https://github.com/Serennity007/Serennity007-portfolio) | ✅ 文件内容 | 按需 / On demand | 梁正涛 &#124; 北京理工大学硕士在读 &#124; KSEM（CCF-C）会议论文 1 篇 &#124; 代表项目与中英文简历 |
+| [resume](https://github.com/Serennity007/resume) | ✅ 文件内容 | 按需 / On demand | Resume of Liang Zhengtao — AI research, LLM agents, RAG and open-source engineering. PDF, HTML and JSON; 中文 / English / 日本語. |
+| [Serennity007-portfolio](https://github.com/Serennity007/Serennity007-portfolio) | ✅ 文件内容 | 按需 / On demand | AI researcher and open-source developer &#124; Selected projects, bilingual portfolio and resume |
 | [student-progress-demo](https://github.com/Serennity007/student-progress-demo) | ✅ 文件内容 | 按需 / On demand | Study progress tracking system demo (Flask + SQLite + vanilla JS) |
 | [awesome-adobe-xd](https://github.com/Serennity007/awesome-adobe-xd) | 🟡 占位 | 待评估 / Pending | Best Adobe XD resources |
 | [awesome-astro](https://github.com/Serennity007/awesome-astro) | 🟡 占位 | 待评估 / Pending | Best Astro resources |
@@ -424,13 +425,14 @@
 
 ## 其他
 
-21 个仓库。
+22 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
 | [ad-blocker](https://github.com/Serennity007/ad-blocker) | ✅ 文件内容 | 按需 / On demand | Ad Blocker Extension |
 | [build-your-own-x-cn](https://github.com/Serennity007/build-your-own-x-cn) | ✅ 文件内容 | 按需 / On demand | Build tech from scratch - 10 hands-on tutorials (OS, DB, compiler, blockchain). Chinese version. |
 | [github-stars-analysis](https://github.com/Serennity007/github-stars-analysis) | ✅ 文件内容 | 按需 / On demand | Data-driven analysis of GitHub star trends - what makes repos go viral. |
+| [house-value-cn](https://github.com/Serennity007/house-value-cn) | ✅ 文件内容 | 按需 / On demand | A browser-only Chinese housing valuation demo with fictional sample data. |
 | [huachen-securities-law](https://github.com/Serennity007/huachen-securities-law) | ✅ 文件内容 | 按需 / On demand | 证券交易法律制度 · 华辰科技课堂模拟游戏 |
 | [my-dotfiles](https://github.com/Serennity007/my-dotfiles) | ✅ 文件内容 | 按需 / On demand | Developer environment configs - Zsh, Git, VS Code, Neovim, Tmux. |
 | [pure-ai-proofs](https://github.com/Serennity007/pure-ai-proofs) | ✅ 文件内容 | 按需 / On demand | Pure AI proofs (Lean 4.36, zero Mathlib, zero sorry): Fermat's little theorem, infinitude of primes p=1 (mod 3) and p=1 (mod 4), p=3 (mod 4), irrationality of sqrt(p), fundamental  |
@@ -512,4 +514,4 @@
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
 | [repo-catalog](https://github.com/Serennity007/repo-catalog) | ✅ 文件内容 | 按需 / On demand | 公开项目导航：353 个仓库、15 个分类，中英文入口、按用途直达工具与 Skills，附公开文件证据和可重跑更新脚本。 |
-| [Serennity007](https://github.com/Serennity007/Serennity007) | ✅ 文件内容 | 按需 / On demand | BIT M.S. student &#124; 1 KSEM paper (CCF-C) &#124; AI Skills, full-stack apps and developer tools |
+| [Serennity007](https://github.com/Serennity007/Serennity007) | ✅ 文件内容 | 按需 / On demand | AI researcher and open-source builder &#124; 1 KSEM paper (CCF-C) &#124; Agent safety, memory and evaluation &#124; Developer tools |

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "owner": "Serennity007",
-  "checked_on": "2026-12-21",
+  "checked_on": "2026-12-26",
   "repositories": [
     {
       "name": "a-share-analyst",
@@ -535,6 +535,29 @@
       }
     },
     {
+      "name": "awesome-agent-evals",
+      "url": "https://github.com/Serennity007/awesome-agent-evals",
+      "description": "Bilingual guide to LLM agent benchmarks, evaluation frameworks and observability tools. 38 entries, 8 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T09:21:38Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 9,
+        "tree_sha": "094c564a795f26cfb607f43052b565927d3fc920",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "tests/test_catalog.py"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "awesome-agent-interview",
       "url": "https://github.com/Serennity007/awesome-agent-interview",
       "description": "🔥 Agent 八股文 · 242 questions · 162 curated repos · 64 papers · 14 system designs. Chinese answers + follow-ups + roadmap. Stop memorizing, start passing.",
@@ -542,19 +565,42 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-14T19:27:44Z",
+      "pushed_at": "2026-12-21T10:42:31Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 48,
-        "tree_sha": "977e673c62078dc52ce519544781f87437c4c6a9",
+        "tree_sha": "9037072e4c045843b3fdc9ab1acdbd7422ef0f15",
         "evidence": [
           "CITATION.cff",
           "SECURITY.md",
           "data/curation.psv",
           "data/repos.json",
           "data/repos_meta.json"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
+      "name": "awesome-agent-memory",
+      "url": "https://github.com/Serennity007/awesome-agent-memory",
+      "description": "Curated bilingual map of agent memory layers, temporal knowledge graphs, benchmarks and foundational papers. 29 entries, 8 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T09:21:26Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 9,
+        "tree_sha": "1da99df32c98af00e8c7b3d24e79371c96296aaa",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "tests/test_catalog.py"
         ],
         "readme_path": "README.md"
       }
@@ -567,13 +613,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-14T19:29:12Z",
+      "pushed_at": "2026-12-21T10:44:39Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 26,
-        "tree_sha": "b7c001df3580e0149e3d022f2e11fd8d3f067375",
+        "tree_sha": "da39d433c17d5b67b36195f672b4f68b208138a0",
         "evidence": [
           "CITATION.cff",
           "SECURITY.md",
@@ -1182,13 +1228,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-14T19:07:58Z",
+      "pushed_at": "2026-12-21T10:29:39Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 25,
-        "tree_sha": "207f191ea89e044ee4bac37d0bc0a06c519e4a36",
+        "tree_sha": "f2306830e109c00715e17ad15b3a1403194cb472",
         "evidence": [
           "CITATION.cff",
           "SECURITY.md",
@@ -1245,13 +1291,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-14T19:31:22Z",
+      "pushed_at": "2026-12-21T10:47:17Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 26,
-        "tree_sha": "7fd1a23a210147d7a32dbcf1ac4cd64c08600562",
+        "tree_sha": "3ff997ddc5f83d2e45afbe46cc76c951884b20bf",
         "evidence": [
           "CITATION.cff",
           "SECURITY.md",
@@ -2943,13 +2989,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T06:54:54Z",
+      "pushed_at": "2026-12-26T07:01:36Z",
       "stars": 53,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 3036,
-        "tree_sha": "89fe26fca664852c819e70b9fd7bf6fe9d9f9da8",
+        "files": 3073,
+        "tree_sha": "3ddd5a99674444939286664cf2bfa4128abc18c8",
         "evidence": [
           "docs/LANGUAGES.md",
           "docs/LOCALIZATION-VERIFICATION.md",
@@ -3278,13 +3324,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-14T19:16:53Z",
-      "stars": 3,
+      "pushed_at": "2026-12-21T10:35:53Z",
+      "stars": 4,
       "language": "JavaScript",
       "inspection": {
         "state": "content",
         "files": 58,
-        "tree_sha": "e377476ebe16727b42f2fbb6c1d1d288b537c861",
+        "tree_sha": "d0e127a8110bf07cfbedd27435e7686e988764f4",
         "evidence": [
           ".markdownlint.json",
           ".pipeline.svg",
@@ -3631,31 +3677,6 @@
           "beijing-food-map/README.md",
           "beijing-food-map/apps/api/.env.example",
           "beijing-food-map/apps/api/package.json"
-        ],
-        "readme_path": "README.md"
-      }
-    },
-    {
-      "name": "beiligong-ppt-skill",
-      "url": "https://github.com/Serennity007/beiligong-ppt-skill",
-      "description": "PPT 批量改造 Skill：白底深字、标题分层、字号分级放大与实测回退、院标与目录重排",
-      "private": false,
-      "fork": false,
-      "archived": false,
-      "default_branch": "master",
-      "pushed_at": "2026-10-30T14:51:25Z",
-      "stars": 0,
-      "language": "Python",
-      "inspection": {
-        "state": "content",
-        "files": 33,
-        "tree_sha": "3329348ad5f99523674073c95933ce56feae134f",
-        "evidence": [
-          "SKILL.md",
-          "assets/README.md",
-          "assets/logo_示例_人工智能学院.png",
-          "case/deco_config.json",
-          "case/enlarge_config.json"
         ],
         "readme_path": "README.md"
       }
@@ -5280,6 +5301,29 @@
       }
     },
     {
+      "name": "house-value-cn",
+      "url": "https://github.com/Serennity007/house-value-cn",
+      "description": "A browser-only Chinese housing valuation demo with fictional sample data.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-23T11:08:16Z",
+      "stars": 0,
+      "language": "HTML",
+      "inspection": {
+        "state": "content",
+        "files": 3,
+        "tree_sha": "9620fd1831afd4cdc5132756454924f5bf6bd64e",
+        "evidence": [
+          ".nojekyll",
+          "index.html",
+          "share-card.jpg"
+        ],
+        "readme_path": null
+      }
+    },
+    {
       "name": "http-client",
       "url": "https://github.com/Serennity007/http-client",
       "description": "HTTP client CLI (like curl but better)",
@@ -6778,13 +6822,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-14T15:47:44Z",
+      "pushed_at": "2026-12-21T07:21:09Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 23,
-        "tree_sha": "6187a173483fde47e5d31e1f78de49e0f405c7d8",
+        "tree_sha": "df16c02961473b693fee3e78b89a5e7bdc35a96b",
         "evidence": [
           "data/featured.json",
           "data/projects.json",
@@ -6798,18 +6842,18 @@
     {
       "name": "resume",
       "url": "https://github.com/Serennity007/resume",
-      "description": "Resume of Liang Zhengtao — AI research, LLM agents, RAG. One-page PDF + printable HTML + JSON, 中文 / English / 日本語.",
+      "description": "Resume of Liang Zhengtao — AI research, LLM agents, RAG and open-source engineering. PDF, HTML and JSON; 中文 / English / 日本語.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-12T11:20:03Z",
+      "pushed_at": "2026-12-26T09:25:46Z",
       "stars": 0,
       "language": "HTML",
       "inspection": {
         "state": "content",
         "files": 13,
-        "tree_sha": "9f6c90e4e410d0a3eec222c2e651cc5fcbdeed8b",
+        "tree_sha": "cb80502615db1fb05934cb6b5fa0cdd29f4de36e",
         "evidence": [
           "data/resume.json",
           "index.html",
@@ -6891,18 +6935,18 @@
     {
       "name": "Serennity007",
       "url": "https://github.com/Serennity007/Serennity007",
-      "description": "BIT M.S. student | 1 KSEM paper (CCF-C) | AI Skills, full-stack apps and developer tools",
+      "description": "AI researcher and open-source builder | 1 KSEM paper (CCF-C) | Agent safety, memory and evaluation | Developer tools",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T03:30:19Z",
+      "pushed_at": "2026-12-26T09:25:48Z",
       "stars": 2,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 10,
-        "tree_sha": "a77f9e4983c3de8049f4d616c07b847973747e3e",
+        "tree_sha": "8b6185f85962e1f939aee7ec36bcf73c3f0ac8c6",
         "evidence": [
           "CONTEXT.md",
           "docs/adr/0001-language-reduction-en-zh.md",
@@ -6914,18 +6958,18 @@
     {
       "name": "Serennity007-portfolio",
       "url": "https://github.com/Serennity007/Serennity007-portfolio",
-      "description": "梁正涛 | 北京理工大学硕士在读 | KSEM（CCF-C）会议论文 1 篇 | 代表项目与中英文简历",
+      "description": "AI researcher and open-source developer | Selected projects, bilingual portfolio and resume",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-27T10:22:06Z",
+      "pushed_at": "2026-12-26T09:25:42Z",
       "stars": 2,
       "language": "HTML",
       "inspection": {
         "state": "content",
         "files": 42,
-        "tree_sha": "d100136a717eac45962e4d688b3515b1a28d07c0",
+        "tree_sha": "b1dc38f950f346194b384029bc4e520cc8ee1991",
         "evidence": [
           "404.html",
           "assets/featured.css",

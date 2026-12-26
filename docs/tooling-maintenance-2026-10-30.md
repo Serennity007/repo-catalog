@@ -2,9 +2,9 @@
 
 ## PPT 排版工具
 
-[beiligong-ppt-skill 修复 e456978](https://github.com/Serennity007/beiligong-ppt-skill/commit/e456978)：统一检查输入、输出路径，拒绝覆盖源 PPT、配置、字号映射和 fit，也拒绝多个输出指向同一文件。相对路径和已有硬链接别名会一并核对；冲突返回退出码 2，发生在写文件或启动 Office 之前。`--deliver` 保留更新独立交付文件的用途。
+PPT 排版工具（原仓库已转私有，提交 `e456978`）：统一检查输入、输出路径，拒绝覆盖源 PPT、配置、字号映射和 fit，也拒绝多个输出指向同一文件。相对路径和已有硬链接别名会一并核对；冲突返回退出码 2，发生在写文件或启动 Office 之前。`--deliver` 保留更新独立交付文件的用途。
 
-原有 8 项加新增 6 项，共 14 项测试通过。使用的是合成 PPT 和假 COM 对象；未进行真实 PowerPoint 渲染或真实课件视觉验收。路径检查没有解决 fit 与课件指纹及完整覆盖的校验边界，原有说明仍保留。[维护说明](https://github.com/Serennity007/beiligong-ppt-skill/blob/master/CHANGELOG.md)。
+原有 8 项加新增 6 项，共 14 项测试通过。使用的是合成 PPT 和假 COM 对象；未进行真实 PowerPoint 渲染或真实课件视觉验收。路径检查没有解决 fit 与课件指纹及完整覆盖的校验边界，原有说明仍保留在私有仓库。
 
 ## git-format
 

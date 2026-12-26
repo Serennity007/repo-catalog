@@ -2,7 +2,7 @@
 
 [中文导航](../README.zh-CN.md) · [English navigator](../README.md) · [作品集 / Portfolio](https://serennity007.github.io/Serennity007-portfolio/#featured-projects) · [维护分级](lifecycle.md)
 
-人工选定的维护重点；内容核对于 2026-10-30。重点不代表稳定性评级或固定响应期限。
+人工选定的维护重点；内容核对于 2026-12-26。重点不代表稳定性评级或固定响应期限。
 
 These are selected maintenance priorities, not stability ratings or a response-time guarantee.
 
@@ -16,7 +16,7 @@ Clone into a new directory. For Python projects, create and activate a dedicated
 | [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) | 让安全审查保留源码位置、有限流向证据和人工复核结论。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#audit) |
 | [agent-trace](https://github.com/Serennity007/agent-trace) | 从编码 Agent 的本地日志查看 token、工具调用和成本估算。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#agent-trace) |
 | [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) | 在保留论文版面坐标的前提下，把已有中文译文写回 PDF 并检查。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#paper) |
-| [beiligong-ppt-skill](https://github.com/Serennity007/beiligong-ppt-skill) | 把字号、底色、标题与院标调整变成可复跑的课件改版流程。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#ppt) |
+| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 给 Agent 选记忆后端和评测工具时，把记忆层、时序图谱、基准、评测框架与可观测性工具放进同一张可核对的地图。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#memory) |
 | [taotao-futures-research](https://github.com/Serennity007/taotao-futures-research) | 在共同区间、信息时点与样本覆盖明确的条件下比较产业板块。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#futures) |
 
 <a id="quant"></a>
@@ -127,31 +127,31 @@ python tests/smoke_test.py
 
 [完整指南 / Guide](https://github.com/Serennity007/paper-zh-translation/blob/main/README.md) · [验证及变更范围 / Evidence](https://github.com/Serennity007/paper-zh-translation/blob/main/CHANGELOG.md)
 
-<a id="ppt"></a>
+<a id="memory"></a>
 
-## 已有 PPTX 批量改版 / Batch formatting for existing PPTX
+## Agent 记忆与评测合集 / Agent memory and evaluation collections
 
-`beiligong-ppt-skill` · 默认分支 / default branch: `master`
+`awesome-agent-memory` · 默认分支 / default branch: `main`
 
 | 项目说明 / Field | 中文 | English |
 | --- | --- | --- |
-| 用途 / Purpose | 把字号、底色、标题与院标调整变成可复跑的课件改版流程。 | Turn font, background, title and logo changes into a repeatable slide workflow. |
-| 输入 / Input | 已有 PPTX 和按课件调整的配置；首次运行用合成单页。 | An existing PPTX with deck-specific configuration; begin with a synthetic slide. |
-| 输出 / Output | 分版本 PPTX、字号映射和扫描 JSON；完整流程另含实测与审计。 | Versioned PPTX files, font-size mappings and scan JSON; the full workflow adds measurement and audit. |
-| 具体实现 / Contribution | 课件改版 Skill、批处理脚本、PowerPoint 实测回退与输出路径保护。 | A slide workflow, batch scripts, PowerPoint measurement/fallback and output-path guards. |
-| 环境 / Environment | 基础演示只需 Python 3.10+ 与 python-pptx；实测/导出需 Windows PowerPoint。 | The basic demo needs Python 3.10+ and python-pptx; measurement/export needs Windows PowerPoint. |
-| 边界 / Limits | 无 Office 演示只验证扫描和字号映射，不证明排版可交付；fit 未绑定课件指纹。 | The Office-free demo checks scanning and size mapping, not deliverable layout. Fit data is not bound to a deck fingerprint. |
+| 用途 / Purpose | 给 Agent 选记忆后端和评测工具时，把记忆层、时序图谱、基准、评测框架与可观测性工具放进同一张可核对的地图。 | Choose a memory backend and evaluation stack from one verifiable map of memory layers, temporal graphs, benchmarks, frameworks and observability tools. |
+| 输入 / Input | 公开仓库与论文链接；无需安装清单内项目即可阅读。 | Public repository and paper links; no need to install any listed project to read the map. |
+| 输出 / Output | 中英双语 README、catalog JSON 数据源与 8 项单元测试。 | Bilingual README files, catalog JSON sources and 8 unit tests. |
+| 具体实现 / Contribution | 逐条核对规范链接与定位；记录 29 条记忆条目、38 条评测条目及 2026-12-26 的 Star 快照。 | Canonical links and positioning checked entry by entry; 29 memory entries, 38 evaluation entries and a dated star snapshot. |
+| 环境 / Environment | Python 3.11+ 标准库；无需第三方依赖。 | Python 3.11+ standard library only; no third-party dependencies. |
+| 边界 / Limits | 清单用于导航与选型，不对每个项目做独立安全审计或性能复测。 | The lists support navigation and selection; they do not independently security-audit or benchmark each project. |
 
 ```sh
-git clone https://github.com/Serennity007/beiligong-ppt-skill.git
-cd beiligong-ppt-skill
-python -m pip install "python-pptx>=1.0.2,<2"
-python examples/run_demo.py
+git clone https://github.com/Serennity007/awesome-agent-memory.git
+cd awesome-agent-memory
+python scripts/build.py --check
+python -m unittest discover -s tests -v
 ```
 
-**成功时 / Expected:** 打印 PASS 和新的 _build/demo-… 目录，含 source.pptx、enlarged.pptx、scan.json、size_map.json。 Print PASS and a new _build/demo-… directory with source.pptx, enlarged.pptx, scan.json and size_map.json.
+**成功时 / Expected:** 输出 OK；8 项测试在 Python 3.11 与 3.13 上通过。 Prints OK; 8 tests pass on Python 3.11 and 3.13.
 
-[完整指南 / Guide](https://github.com/Serennity007/beiligong-ppt-skill/blob/master/README.md) · [验证及变更范围 / Evidence](https://github.com/Serennity007/beiligong-ppt-skill/blob/master/CHANGELOG.md)
+[完整指南 / Guide](https://github.com/Serennity007/awesome-agent-memory) · [验证及变更范围 / Evidence](https://github.com/Serennity007/awesome-agent-memory/actions)
 
 <a id="futures"></a>
 

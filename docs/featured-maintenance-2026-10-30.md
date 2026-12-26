@@ -4,7 +4,7 @@
 
 ## 展示和维护
 
-- 六个维护重点：`awesome-stock-quant-skills`、`xss-audit-desktop`、`agent-trace`、`paper-zh-translation`、`beiligong-ppt-skill`、`taotao-futures-research`。
+- 六个维护重点：`awesome-stock-quant-skills`、`xss-audit-desktop`、`agent-trace`、`paper-zh-translation`、一个已转为私有的 PPT 课件排版项目、`taotao-futures-research`。
 - `data/projects.json` 保存双语用途、输入、输出、具体实现、环境、适用边界、上手命令与证据链接。导航、首次运行指南、个人主页精选和作品集卡片共用这份清单。
 - 351 个公开仓库分别显示重点、按需、参考或待评估。文件内容状态保持独立；本轮未自动归档、删除或转移仓库。
 - 导出脚本只替换已标记区域，缺失/重复/倒置标记在写文件前报错。同步仍由维护者执行和分别提交，未启用跨仓库自动推送。
@@ -40,7 +40,7 @@ GitHub 个人主页的六项 README 精选不等于账户的 Pinned 设置。网
 | 仓库 | 本轮源码提交 |
 | --- | --- |
 | Agent Trace | [33d3a6a：目录与 JSON 修复](https://github.com/Serennity007/agent-trace/commit/33d3a6a29d81f3871e817c6e36ab2c0eb2168ffa)；[9d8a644：旧版 CI 测试清理兼容](https://github.com/Serennity007/agent-trace/commit/9d8a64463dd262ce1246d89f588fdede8e4187fb) |
-| PPT | [3329348：无 Office 合成上手演示](https://github.com/Serennity007/beiligong-ppt-skill/commit/3329348) |
+| PPT（已转私有） | 已从公开目录移除；验证记录保留在私有仓库 |
 | Profile | [f705f62：六项精选与首次运行入口](https://github.com/Serennity007/Serennity007/commit/f705f62) |
 | Portfolio | [25392e9：六项静态展示与旧数量校正](https://github.com/Serennity007/Serennity007-portfolio/commit/25392e93a4f18ea1ee523faf227ed9c9d0c93acb) |
 | Catalog | [cfbe60f：统一清单、上手指南与维护分级](https://github.com/Serennity007/repo-catalog/commit/cfbe60f) |

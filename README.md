@@ -6,7 +6,7 @@ Find a tool by task, then browse the complete public repository index.
 
 [Profile](https://github.com/Serennity007) · [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Full index / 全量索引](docs/catalog.md) · [Maintenance / 维护说明](docs/maintenance.md)
 
-> Checked: **2026-12-21 (Asia/Shanghai)** · **364 public repositories** · 119 with files · 3 README guides · 242 placeholders · 0 empty.
+> Checked: **2026-12-26 (Asia/Shanghai)** · **366 public repositories** · 121 with files · 3 README guides · 242 placeholders · 0 empty.
 
 ## Six focus projects
 
@@ -16,7 +16,7 @@ Find a tool by task, then browse the complete public repository index.
 | [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) | Keep source locations, bounded flow evidence and human decisions together. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#audit) |
 | [agent-trace](https://github.com/Serennity007/agent-trace) | Inspect tokens, tool calls and estimated costs from local coding-agent logs. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#agent-trace) |
 | [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) | Write supplied Chinese translations into the paper's PDF coordinates and inspect the result. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#paper) |
-| [beiligong-ppt-skill](https://github.com/Serennity007/beiligong-ppt-skill) | Turn font, background, title and logo changes into a repeatable slide workflow. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#ppt) |
+| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | Choose a memory backend and evaluation stack from one verifiable map of memory layers, temporal graphs, benchmarks, frameworks and observability tools. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#memory) |
 | [taotao-futures-research](https://github.com/Serennity007/taotao-futures-research) | Compare sectors with explicit common windows, information cutoffs and sample coverage. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#futures) |
 
 [Inputs, outputs and first runs / 输入、输出与首次运行](docs/projects.md) · [Maintenance priorities / 维护分级](docs/lifecycle.md)
@@ -31,7 +31,7 @@ Find a tool by task, then browse the complete public repository index.
 | A-share index breadth and market style | [a-share-index-research-skill](https://github.com/Serennity007/a-share-index-research-skill) | [README](https://github.com/Serennity007/a-share-index-research-skill) |
 | Static source review with desktop, CLI and browser tools | [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) | [Releases](https://github.com/Serennity007/xss-audit-desktop/releases) |
 | Translate paper PDFs into Chinese with layout guidance | [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) | [README](https://github.com/Serennity007/paper-zh-translation) |
-| Batch PowerPoint formatting and measured font sizing | [beiligong-ppt-skill](https://github.com/Serennity007/beiligong-ppt-skill) | [README](https://github.com/Serennity007/beiligong-ppt-skill) |
+| Curated map of memory layers, benchmarks and papers for LLM agents | [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | [README](https://github.com/Serennity007/awesome-agent-memory) |
 | Finance RSS in Obsidian; derived from Qiaomu AI RSS | [serenity-stock-rss](https://github.com/Serennity007/serenity-stock-rss) | [Releases](https://github.com/Serennity007/serenity-stock-rss/releases) |
 | Curated agent research reading | [zhengtao-picks](https://github.com/Serennity007/zhengtao-picks) | [README](https://github.com/Serennity007/zhengtao-picks) |
 | Local coding-agent session usage analytics | [agent-trace](https://github.com/Serennity007/agent-trace) | [README](https://github.com/Serennity007/agent-trace) |
@@ -45,16 +45,16 @@ Find a tool by task, then browse the complete public repository index.
 | [股票 · 期货 · 量化](docs/catalog.md#markets) | 9 | 8 |
 | [Obsidian · RSS · 精选阅读](docs/catalog.md#reading) | 7 | 7 |
 | [安全 · 审计 · 逆向](docs/catalog.md#security) | 14 | 4 |
-| [科研 · 论文 · 演示文稿](docs/catalog.md#research) | 7 | 7 |
+| [科研 · 论文 · 演示文稿](docs/catalog.md#research) | 6 | 6 |
 | [AI 工具清单 · 精选合集](docs/catalog.md#ai-lists) | 4 | 4 |
 | [命令行与 npm 工具](docs/catalog.md#cli) | 65 | 6 |
-| [AI 编码 · Agent · Skills](docs/catalog.md#agents) | 41 | 21 |
+| [AI 编码 · Agent · Skills](docs/catalog.md#agents) | 43 | 23 |
 | [学习路线 · 速查表 · 备考](docs/catalog.md#learning) | 43 | 3 |
 | [后端 · 基础设施 · 数据](docs/catalog.md#infra) | 26 | 1 |
 | [前端 · 设计 · 图形 · 视频](docs/catalog.md#frontend) | 28 | 9 |
 | [语言与运行时生态](docs/catalog.md#languages) | 19 | 0 |
 | [开发者资源索引](docs/catalog.md#resources) | 43 | 6 |
-| [其他](docs/catalog.md#other) | 21 | 9 |
+| [其他](docs/catalog.md#other) | 22 | 10 |
 | [转载 · 镜像](docs/catalog.md#mirrors) | 16 | 16 |
 | [Fork · 上游项目](docs/catalog.md#forks) | 19 | 19 |
 | [个人主页 · 导航](docs/catalog.md#home) | 2 | 2 |
@@ -63,14 +63,14 @@ Find a tool by task, then browse the complete public repository index.
 
 | Project / 项目 | Pushed / 推送日期（北京时间） |
 | --- | --- |
-| [awesome-stock-quant-skills](https://github.com/Serennity007/awesome-stock-quant-skills) | 2026-12-21 |
-| [awesome-cybersecurity](https://github.com/Serennity007/awesome-cybersecurity) | 2026-12-15 |
-| [awesome-agent-security](https://github.com/Serennity007/awesome-agent-security) | 2026-12-15 |
-| [awesome-agent-interview](https://github.com/Serennity007/awesome-agent-interview) | 2026-12-15 |
-| [awesome-video-creation](https://github.com/Serennity007/awesome-video-creation) | 2026-12-15 |
-| [awesome-cs-fundamentals](https://github.com/Serennity007/awesome-cs-fundamentals) | 2026-12-15 |
-| [awesome-ai-browser-automation](https://github.com/Serennity007/awesome-ai-browser-automation) | 2026-12-12 |
-| [awesome-ai-job-search](https://github.com/Serennity007/awesome-ai-job-search) | 2026-12-12 |
+| [resume](https://github.com/Serennity007/resume) | 2026-12-26 |
+| [Serennity007-portfolio](https://github.com/Serennity007/Serennity007-portfolio) | 2026-12-26 |
+| [awesome-agent-evals](https://github.com/Serennity007/awesome-agent-evals) | 2026-12-26 |
+| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 2026-12-26 |
+| [awesome-stock-quant-skills](https://github.com/Serennity007/awesome-stock-quant-skills) | 2026-12-26 |
+| [house-value-cn](https://github.com/Serennity007/house-value-cn) | 2026-12-23 |
+| [awesome-cybersecurity](https://github.com/Serennity007/awesome-cybersecurity) | 2026-12-21 |
+| [awesome-agent-security](https://github.com/Serennity007/awesome-agent-security) | 2026-12-21 |
 
 ## Update and verify
 
