@@ -6,7 +6,7 @@
 
 [Profile](https://github.com/Serennity007) · [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Full index / 全量索引](docs/catalog.md) · [Maintenance / 维护说明](docs/maintenance.md)
 
-> 核对日期：**2026-12-26（北京时间）** · **366 个公开仓库** · 121 个含文件内容 · 3 个 README 文档库 · 242 个占位 · 0 个空仓库。
+> 核对日期：**2026-12-26（北京时间）** · **370 个公开仓库** · 125 个含文件内容 · 3 个 README 文档库 · 242 个占位 · 0 个空仓库。
 
 ## 六个重点项目
 
@@ -48,12 +48,12 @@
 | [科研 · 论文 · 演示文稿](docs/catalog.md#research) | 6 | 6 |
 | [AI 工具清单 · 精选合集](docs/catalog.md#ai-lists) | 4 | 4 |
 | [命令行与 npm 工具](docs/catalog.md#cli) | 65 | 6 |
-| [AI 编码 · Agent · Skills](docs/catalog.md#agents) | 43 | 23 |
+| [AI 编码 · Agent · Skills](docs/catalog.md#agents) | 45 | 25 |
 | [学习路线 · 速查表 · 备考](docs/catalog.md#learning) | 43 | 3 |
 | [后端 · 基础设施 · 数据](docs/catalog.md#infra) | 26 | 1 |
 | [前端 · 设计 · 图形 · 视频](docs/catalog.md#frontend) | 28 | 9 |
 | [语言与运行时生态](docs/catalog.md#languages) | 19 | 0 |
-| [开发者资源索引](docs/catalog.md#resources) | 43 | 6 |
+| [开发者资源索引](docs/catalog.md#resources) | 45 | 8 |
 | [其他](docs/catalog.md#other) | 22 | 10 |
 | [转载 · 镜像](docs/catalog.md#mirrors) | 16 | 16 |
 | [Fork · 上游项目](docs/catalog.md#forks) | 19 | 19 |
@@ -63,14 +63,14 @@
 
 | Project / 项目 | Pushed / 推送日期（北京时间） |
 | --- | --- |
+| [awesome-synthetic-data](https://github.com/Serennity007/awesome-synthetic-data) | 2026-12-26 |
+| [awesome-ai-scientists](https://github.com/Serennity007/awesome-ai-scientists) | 2026-12-26 |
+| [awesome-llm-reasoning](https://github.com/Serennity007/awesome-llm-reasoning) | 2026-12-26 |
+| [awesome-local-ai](https://github.com/Serennity007/awesome-local-ai) | 2026-12-26 |
 | [resume](https://github.com/Serennity007/resume) | 2026-12-26 |
 | [Serennity007-portfolio](https://github.com/Serennity007/Serennity007-portfolio) | 2026-12-26 |
 | [awesome-agent-evals](https://github.com/Serennity007/awesome-agent-evals) | 2026-12-26 |
 | [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 2026-12-26 |
-| [awesome-stock-quant-skills](https://github.com/Serennity007/awesome-stock-quant-skills) | 2026-12-26 |
-| [house-value-cn](https://github.com/Serennity007/house-value-cn) | 2026-12-23 |
-| [awesome-cybersecurity](https://github.com/Serennity007/awesome-cybersecurity) | 2026-12-21 |
-| [awesome-agent-security](https://github.com/Serennity007/awesome-agent-security) | 2026-12-21 |
 
 ## 更新与校验
 

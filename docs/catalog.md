@@ -2,7 +2,7 @@
 
 [导航首页](../README.zh-CN.md) · [English](../README.md) · [分类规则与维护](maintenance.md) · [维护优先级](lifecycle.md)
 
-核对日期：2026-12-26（北京时间）。共 366 个公开仓库；在页面内搜索仓库名即可定位。
+核对日期：2026-12-26（北京时间）。共 370 个公开仓库；在页面内搜索仓库名即可定位。
 
 ✅ 含文件内容 · 📖 README 文档库 · 🟡 占位 · ⚪ 空仓库；🔗 Fork · 🪞 自述转载。文件数不代表功能已验证。
 
@@ -169,7 +169,7 @@
 
 ## AI 编码 · Agent · Skills
 
-43 个仓库。
+45 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
@@ -181,10 +181,12 @@
 | [awesome-ai-agents](https://github.com/Serennity007/awesome-ai-agents) | ✅ 文件内容 | 按需 / On demand | 🤖 12 skills for building production AI agents. LangChain, AutoGPT, CrewAI patterns. |
 | [awesome-ai-alignment](https://github.com/Serennity007/awesome-ai-alignment) | ✅ 文件内容 | 按需 / On demand | 12 AI safety and alignment skills - RLHF, red teaming, multimodal safety, evaluation |
 | [awesome-ai-rules](https://github.com/Serennity007/awesome-ai-rules) | ✅ 文件内容 | 按需 / On demand | 🧠 20 production AI coding rules for Cursor, Claude Code, Kimi Code, Copilot. Copy-paste config. |
+| [awesome-ai-scientists](https://github.com/Serennity007/awesome-ai-scientists) | ✅ 文件内容 | 按需 / On demand | Open autonomous research systems, deep-research tools, scientific benchmarks and domain agents. 25 entries, 8 tests. |
 | [awesome-ai-tools-review](https://github.com/Serennity007/awesome-ai-tools-review) | ✅ 文件内容 | 按需 / On demand | Awesome awesome-ai-tools-review collection |
 | [awesome-creative-skills](https://github.com/Serennity007/awesome-creative-skills) | ✅ 文件内容 | 按需 / On demand | 10 AI skills - movie posters, album covers, logos, film emulation, character design. |
 | [awesome-devops-skills](https://github.com/Serennity007/awesome-devops-skills) | ✅ 文件内容 | 按需 / On demand | 12 DevOps skills - CI/CD, Docker, Kubernetes, AWS, Terraform, monitoring. |
 | [awesome-interview-skills](https://github.com/Serennity007/awesome-interview-skills) | ✅ 文件内容 | 按需 / On demand | 14 skills to land your FAANG job - algorithms, system design, behavioral, salary negotiation. |
+| [awesome-llm-reasoning](https://github.com/Serennity007/awesome-llm-reasoning) | ✅ 文件内容 | 按需 / On demand | Open reasoning models, RLVR post-training frameworks, inference-time compute and benchmarks. 29 entries, 8 tests. |
 | [awesome-mcp-servers](https://github.com/Serennity007/awesome-mcp-servers) | ✅ 文件内容 | 按需 / On demand | 🔌 14 verified MCP servers for AI coding assistants. Cursor, Claude Code, Kimi Code configs. |
 | [awesome-portfolio-skills](https://github.com/Serennity007/awesome-portfolio-skills) | ✅ 文件内容 | 按需 / On demand | AI skills for creating resumes and portfolios |
 | [awesome-prompts](https://github.com/Serennity007/awesome-prompts) | ✅ 文件内容 | 按需 / On demand | 💡 285+ tested AI prompts for developers, creators. ChatGPT, Claude, Cursor prompts. |
@@ -373,7 +375,7 @@
 
 ## 开发者资源索引
 
-43 个仓库。
+45 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
@@ -382,6 +384,8 @@
 | [awesome-dev-tools](https://github.com/Serennity007/awesome-dev-tools) | ✅ 文件内容 | 按需 / On demand | 50+ developer tools organized by category - terminal, editors, AI, productivity, design. |
 | [awesome-developer-games](https://github.com/Serennity007/awesome-developer-games) | ✅ 文件内容 | 按需 / On demand | Awesome awesome-developer-games collection |
 | [awesome-geo](https://github.com/Serennity007/awesome-geo) | ✅ 文件内容 | 按需 / On demand | The definitive guide to GEO - get your content recommended by AI search engines |
+| [awesome-local-ai](https://github.com/Serennity007/awesome-local-ai) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to local LLM runtimes, desktop apps, on-device inference and fine-tuning tools. 35 entries, 8 tests. |
+| [awesome-synthetic-data](https://github.com/Serennity007/awesome-synthetic-data) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to generating, curating, labeling and evaluating synthetic data for LLMs and ML. 27 entries, 8 tests. |
 | [awesome-tech-podcasts](https://github.com/Serennity007/awesome-tech-podcasts) | ✅ 文件内容 | 按需 / On demand | Awesome awesome-tech-podcasts collection |
 | [awesome-chatgpt-plugins](https://github.com/Serennity007/awesome-chatgpt-plugins) | 🟡 占位 | 待评估 / Pending | Best ChatGPT plugins |
 | [awesome-chrome-extensions](https://github.com/Serennity007/awesome-chrome-extensions) | 🟡 占位 | 待评估 / Pending | Best Chrome extensions for developers |

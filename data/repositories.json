@@ -876,6 +876,29 @@
       }
     },
     {
+      "name": "awesome-ai-scientists",
+      "url": "https://github.com/Serennity007/awesome-ai-scientists",
+      "description": "Open autonomous research systems, deep-research tools, scientific benchmarks and domain agents. 25 entries, 8 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T10:11:25Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 9,
+        "tree_sha": "b9e162a7edb4ad0d1dfc70e97936b276d4960572",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "tests/test_catalog.py"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "awesome-ai-slides",
       "url": "https://github.com/Serennity007/awesome-ai-slides",
       "description": "58 checked AI presentation tools, Chinese-first apps and open-source slide stacks - free tiers, forms and prompts.",
@@ -2048,6 +2071,29 @@
       }
     },
     {
+      "name": "awesome-llm-reasoning",
+      "url": "https://github.com/Serennity007/awesome-llm-reasoning",
+      "description": "Open reasoning models, RLVR post-training frameworks, inference-time compute and benchmarks. 29 entries, 8 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T10:11:08Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 9,
+        "tree_sha": "28a50adc74882c18bcb4710b40c4b88e8078797d",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "tests/test_catalog.py"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "awesome-llm-tools",
       "url": "https://github.com/Serennity007/awesome-llm-tools",
       "description": "Best LLM tools and frameworks",
@@ -2063,6 +2109,29 @@
         "files": 2,
         "tree_sha": "d699043ead38447e685f51ea99dc7fa73a4c4c54",
         "evidence": [],
+        "readme_path": "README.md"
+      }
+    },
+    {
+      "name": "awesome-local-ai",
+      "url": "https://github.com/Serennity007/awesome-local-ai",
+      "description": "Bilingual guide to local LLM runtimes, desktop apps, on-device inference and fine-tuning tools. 35 entries, 8 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T10:10:54Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 9,
+        "tree_sha": "82c1a370641c8dc1979757a5d8b2d6d1216da904",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "tests/test_catalog.py"
+        ],
         "readme_path": "README.md"
       }
     },
@@ -3041,6 +3110,29 @@
         "files": 2,
         "tree_sha": "8873c55b18b6d51c3f903535aad8ddcdd19debea",
         "evidence": [],
+        "readme_path": "README.md"
+      }
+    },
+    {
+      "name": "awesome-synthetic-data",
+      "url": "https://github.com/Serennity007/awesome-synthetic-data",
+      "description": "Bilingual guide to generating, curating, labeling and evaluating synthetic data for LLMs and ML. 27 entries, 8 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T10:11:54Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 9,
+        "tree_sha": "a468e0107fce45fe621363e62d49b9a408c766d5",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "tests/test_catalog.py"
+        ],
         "readme_path": "README.md"
       }
     },
@@ -6822,13 +6914,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-21T07:21:09Z",
+      "pushed_at": "2026-12-26T09:35:00Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 23,
-        "tree_sha": "df16c02961473b693fee3e78b89a5e7bdc35a96b",
+        "tree_sha": "2db76d1d7aedc489fa8dbcd8e8f297f54b02e283",
         "evidence": [
           "data/featured.json",
           "data/projects.json",
@@ -6940,13 +7032,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T09:25:48Z",
+      "pushed_at": "2026-12-26T10:12:25Z",
       "stars": 2,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 10,
-        "tree_sha": "8b6185f85962e1f939aee7ec36bcf73c3f0ac8c6",
+        "tree_sha": "29dd36b9e8c1b61c1ed8d8b88c0716d94443f063",
         "evidence": [
           "CONTEXT.md",
           "docs/adr/0001-language-reduction-en-zh.md",
