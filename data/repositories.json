@@ -542,13 +542,37 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T12:48:07Z",
+      "pushed_at": "2026-12-26T15:31:24Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "d7b3a165b4b1010f408099c0a0288f797fd6a99d",
+        "tree_sha": "56a4ce94585e013d918cb7c6d7fe2487cbee62fd",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "scripts/check_links.py",
+          "tests/test_catalog.py"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
+      "name": "awesome-agent-harnesses",
+      "url": "https://github.com/Serennity007/awesome-agent-harnesses",
+      "description": "Bilingual guide to coding-agent harnesses, fleets, orchestration, remote control and guardrails, including the DeepSeek Harness ecosystem. 32 entries, live link checks, 9 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T15:32:04Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 11,
+        "tree_sha": "0f28dd24c7308fa4b18e623d63ba89143019af38",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -591,13 +615,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T12:47:29Z",
+      "pushed_at": "2026-12-26T15:31:19Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "6502bec514158d25d560df9eb274ab32a758a30c",
+        "tree_sha": "46edd4dd3fc0e99d7de05a20182ca97f4258e6ce",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -615,13 +639,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T12:47:05Z",
+      "pushed_at": "2026-12-26T15:31:53Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "9b64be2d80b5f7334a051c74e38ad0f6093b4628",
+        "tree_sha": "d8c36906701556542984f3bf1653787decf121d0",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -652,6 +676,30 @@
           "data/curation.psv",
           "data/repos.json",
           "data/repos_meta.json"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
+      "name": "awesome-agent-skill-packs",
+      "url": "https://github.com/Serennity007/awesome-agent-skill-packs",
+      "description": "Bilingual catalog of 2026's hottest Agent Skills: official catalogs plus engineering, design, research, security and knowledge-work SKILL.md packs. 28 entries, live link checks, 9 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T15:30:44Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 11,
+        "tree_sha": "993a98b8f7dd997663ca78cef2f929b211818135",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "scripts/check_links.py",
+          "tests/test_catalog.py"
         ],
         "readme_path": "README.md"
       }
@@ -909,13 +957,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T12:47:45Z",
+      "pushed_at": "2026-12-26T15:31:41Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "0716598a7344aa4f0c599d399e07ff338f49f938",
+        "tree_sha": "a715de4244170bd8e2b725f33749ffc54d768d3c",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -1205,6 +1253,30 @@
         "tree_sha": "c68c066d21330421236820c2790ed9c5da166f90",
         "evidence": [],
         "readme_path": null
+      }
+    },
+    {
+      "name": "awesome-context-engineering",
+      "url": "https://github.com/Serennity007/awesome-context-engineering",
+      "description": "Bilingual guide to token compression, persistent context, codebase graphs, retrieval and spec-driven workflows for AI agents. 25 entries, live link checks, 9 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T15:32:09Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 11,
+        "tree_sha": "b3c79cc89b18f5ea0d455c2a694cf3b535f0f590",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "scripts/check_links.py",
+          "tests/test_catalog.py"
+        ],
+        "readme_path": "README.md"
       }
     },
     {
@@ -2105,13 +2177,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T12:47:42Z",
+      "pushed_at": "2026-12-26T15:31:38Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "2cc86242ecf08098d27b5c02cbb1120c308cc446",
+        "tree_sha": "91d1e98c2c6cbeb466a16e01d17aa8306e5449d2",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -2148,13 +2220,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T12:47:38Z",
+      "pushed_at": "2026-12-26T15:31:30Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "ea4ff7d01e62b939dd99baf519177d408e261036",
+        "tree_sha": "be146d0dd3662c2949b3f175d91820f22b335f89",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -3150,13 +3222,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T12:47:50Z",
+      "pushed_at": "2026-12-26T15:31:47Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "705b60b185f6d7111039f5b29032934b05f0c7a1",
+        "tree_sha": "0ab10c3ee5228c558f7ba83a46edf68620dc6af2",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -3313,13 +3385,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T12:47:18Z",
+      "pushed_at": "2026-12-26T15:31:59Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "78e4325c9d8657da25ff042872b6bdcc1444f654",
+        "tree_sha": "dc6db29b059cb5e3bd39081509bb8be2aced0294",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -6993,13 +7065,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T11:51:04Z",
+      "pushed_at": "2026-12-26T12:52:29Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 23,
-        "tree_sha": "30c5add2ae23ce7586f0f89af43c1ef21601d812",
+        "tree_sha": "6957a84c60f0c57690e1a57b0e7f819647e5b294",
         "evidence": [
           "data/featured.json",
           "data/projects.json",
@@ -7106,22 +7178,24 @@
     {
       "name": "Serennity007",
       "url": "https://github.com/Serennity007/Serennity007",
-      "description": "AI researcher and open-source builder | 1 KSEM paper (CCF-C) | Agent safety, memory and evaluation | Developer tools",
+      "description": "AI researcher & open-source builder · agent collaboration, safety & developer tools · KSEM (CCF-C) · building MurmurBay",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T12:48:32Z",
+      "pushed_at": "2026-12-26T15:33:48Z",
       "stars": 2,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 10,
-        "tree_sha": "db85d0166fcdbba65137712a22d2e53ef2f077f8",
+        "files": 22,
+        "tree_sha": "2fb041a2c803136e3b6af090fb51869b924c1818",
         "evidence": [
           "CONTEXT.md",
-          "docs/adr/0001-language-reduction-en-zh.md",
-          "scripts/generate_animal_snake.py"
+          "assets/card-agent-memory.svg",
+          "assets/card-agent-trace.svg",
+          "assets/card-futures.svg",
+          "assets/card-murmurbay.svg"
         ],
         "readme_path": "README.md"
       }
@@ -7134,13 +7208,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T12:48:15Z",
+      "pushed_at": "2026-12-26T15:32:20Z",
       "stars": 2,
       "language": "HTML",
       "inspection": {
         "state": "content",
         "files": 42,
-        "tree_sha": "2695fbd327df231d0a171df15fedfea7c3553823",
+        "tree_sha": "b7bc2d6d310b3f86d4b7a25cf24bdb13e0c10bd9",
         "evidence": [
           "404.html",
           "assets/featured.css",

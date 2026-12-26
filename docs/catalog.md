@@ -2,7 +2,7 @@
 
 [导航首页](../README.zh-CN.md) · [English](../README.md) · [分类规则与维护](maintenance.md) · [维护优先级](lifecycle.md)
 
-核对日期：2026-12-26（北京时间）。共 373 个公开仓库；在页面内搜索仓库名即可定位。
+核对日期：2026-12-26（北京时间）。共 376 个公开仓库；在页面内搜索仓库名即可定位。
 
 ✅ 含文件内容 · 📖 README 文档库 · 🟡 占位 · ⚪ 空仓库；🔗 Fork · 🪞 自述转载。文件数不代表功能已验证。
 
@@ -169,16 +169,18 @@
 
 ## AI 编码 · Agent · Skills
 
-46 个仓库。
+48 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
 | [ai-agent-architectures](https://github.com/Serennity007/ai-agent-architectures) | ✅ 文件内容 | 按需 / On demand | Awesome ai-agent-architectures project |
 | [ai-review](https://github.com/Serennity007/ai-review) | ✅ 文件内容 | 按需 / On demand | AI code review CLI. No API key. Rule-based analysis. npx ai-review |
 | [awesome-agent-evals](https://github.com/Serennity007/awesome-agent-evals) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to LLM agent benchmarks, evaluation frameworks and observability tools. 41 entries, live link checks, 9 tests. |
+| [awesome-agent-harnesses](https://github.com/Serennity007/awesome-agent-harnesses) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to coding-agent harnesses, fleets, orchestration, remote control and guardrails, including the DeepSeek Harness ecosystem. 32 entries, live link checks, 9 tests. |
 | [awesome-agent-interview](https://github.com/Serennity007/awesome-agent-interview) | ✅ 文件内容 | 按需 / On demand | 🔥 Agent 八股文 · 242 questions · 162 curated repos · 64 papers · 14 system designs. Chinese answers + follow-ups + roadmap. Stop memorizing, start passing. |
 | [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | ✅ 文件内容 | 重点 / Focus | Curated bilingual map of agent memory layers, temporal graphs, benchmarks and papers. 33 entries, live link checks, 9 tests. |
 | [awesome-agent-protocols](https://github.com/Serennity007/awesome-agent-protocols) | ✅ 文件内容 | 按需 / On demand | Bilingual map of agent interoperability protocols: MCP, A2A, ACP, AG-UI and AP2 specifications, official SDKs and frameworks. 25 entries, live link checks, 9 tests. |
+| [awesome-agent-skill-packs](https://github.com/Serennity007/awesome-agent-skill-packs) | ✅ 文件内容 | 按需 / On demand | Bilingual catalog of 2026's hottest Agent Skills: official catalogs plus engineering, design, research, security and knowledge-work SKILL.md packs. 28 entries, live link checks, 9  |
 | [awesome-ai-agents](https://github.com/Serennity007/awesome-ai-agents) | ✅ 文件内容 | 按需 / On demand | 🤖 12 skills for building production AI agents. LangChain, AutoGPT, CrewAI patterns. |
 | [awesome-ai-alignment](https://github.com/Serennity007/awesome-ai-alignment) | ✅ 文件内容 | 按需 / On demand | 12 AI safety and alignment skills - RLHF, red teaming, multimodal safety, evaluation |
 | [awesome-ai-rules](https://github.com/Serennity007/awesome-ai-rules) | ✅ 文件内容 | 按需 / On demand | 🧠 20 production AI coding rules for Cursor, Claude Code, Kimi Code, Copilot. Copy-paste config. |
@@ -376,11 +378,12 @@
 
 ## 开发者资源索引
 
-46 个仓库。
+47 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
 | [awesome-chinese-developer-tools](https://github.com/Serennity007/awesome-chinese-developer-tools) | ✅ 文件内容 | 按需 / On demand | Chinese developer tools - 8 categories covering dev, cloud, AI, design, collaboration. |
+| [awesome-context-engineering](https://github.com/Serennity007/awesome-context-engineering) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to token compression, persistent context, codebase graphs, retrieval and spec-driven workflows for AI agents. 25 entries, live link checks, 9 tests. |
 | [awesome-cs-fundamentals](https://github.com/Serennity007/awesome-cs-fundamentals) | ✅ 文件内容 | 按需 / On demand | 💻 CS fundamentals · 68 repos, 100 questions, 12-week roadmap. OS, networks, databases, algorithms, system design. Pass the interview, keep the job. |
 | [awesome-dev-tools](https://github.com/Serennity007/awesome-dev-tools) | ✅ 文件内容 | 按需 / On demand | 50+ developer tools organized by category - terminal, editors, AI, productivity, design. |
 | [awesome-developer-games](https://github.com/Serennity007/awesome-developer-games) | ✅ 文件内容 | 按需 / On demand | Awesome awesome-developer-games collection |
@@ -521,4 +524,4 @@
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
 | [repo-catalog](https://github.com/Serennity007/repo-catalog) | ✅ 文件内容 | 按需 / On demand | 公开项目导航：353 个仓库、15 个分类，中英文入口、按用途直达工具与 Skills，附公开文件证据和可重跑更新脚本。 |
-| [Serennity007](https://github.com/Serennity007/Serennity007) | ✅ 文件内容 | 按需 / On demand | AI researcher and open-source builder &#124; 1 KSEM paper (CCF-C) &#124; Agent safety, memory and evaluation &#124; Developer tools |
+| [Serennity007](https://github.com/Serennity007/Serennity007) | ✅ 文件内容 | 按需 / On demand | AI researcher &amp; open-source builder · agent collaboration, safety &amp; developer tools · KSEM (CCF-C) · building MurmurBay |

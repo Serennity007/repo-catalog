@@ -16,7 +16,7 @@ Clone into a new directory. For Python projects, create and activate a dedicated
 | [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) | 让安全审查保留源码位置、有限流向证据和人工复核结论。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#audit) |
 | [agent-trace](https://github.com/Serennity007/agent-trace) | 从编码 Agent 的本地日志查看 token、工具调用和成本估算。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#agent-trace) |
 | [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) | 在保留论文版面坐标的前提下，把已有中文译文写回 PDF 并检查。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#paper) |
-| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 从本地运行、协议互操作、推理与记忆，到评测、合成数据、时间序列和自主科研，用八个双语合集把构建 AI 系统的主要层放进同一张可核对的地图。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#memory) |
+| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 从 2026 最热的 Agent Skills、Harness 与上下文工程，到本地运行、协议、推理、记忆、评测、合成数据、时间序列和自主科研，用十一个双语合集把构建 AI 系统的主要层放进同一张可核对的地图。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#memory) |
 | [taotao-futures-research](https://github.com/Serennity007/taotao-futures-research) | 在共同区间、信息时点与样本覆盖明确的条件下比较产业板块。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#futures) |
 
 <a id="quant"></a>
@@ -135,10 +135,10 @@ python tests/smoke_test.py
 
 | 项目说明 / Field | 中文 | English |
 | --- | --- | --- |
-| 用途 / Purpose | 从本地运行、协议互操作、推理与记忆，到评测、合成数据、时间序列和自主科研，用八个双语合集把构建 AI 系统的主要层放进同一张可核对的地图。 | From local runtimes and agent protocols to reasoning, memory, evaluation, synthetic data, time-series models and autonomous research, eight bilingual collections map the layers of building AI systems. |
+| 用途 / Purpose | 从 2026 最热的 Agent Skills、Harness 与上下文工程，到本地运行、协议、推理、记忆、评测、合成数据、时间序列和自主科研，用十一个双语合集把构建 AI 系统的主要层放进同一张可核对的地图。 | From 2026's hottest Agent Skills, harnesses and context engineering to local runtimes, protocols, reasoning, memory, evaluation, synthetic data, time series and autonomous research, eleven bilingual collections map the layers of building AI systems. |
 | 输入 / Input | 公开仓库与论文链接；无需安装清单内项目即可阅读。 | Public repository and paper links; no need to install any listed project to read the map. |
-| 输出 / Output | 8 个仓库、260 条、每仓库中英双语 README、catalog JSON 数据源、9 项单元测试、构建校验和每周链接巡检。 | Eight repositories, 260 entries, bilingual READMEs per repo, catalog JSON sources, 9 unit tests per repo, build checks and a weekly link check. |
-| 具体实现 / Contribution | 逐条核对规范链接与定位：记忆 33、评测 41、本地 AI 39、LLM 推理 32、AI 科学家 30、合成数据 31、Agent 协议 25、时间序列 29；260 条链接实测通过。 | Canonical links and positioning checked entry by entry: memory 33, evals 41, local AI 39, reasoning 32, AI scientists 30, synthetic data 31, agent protocols 25, time series 29; all 260 links live-checked. |
+| 输出 / Output | 11 个仓库、345 条、每仓库中英双语 README、catalog JSON 数据源、9 项单元测试、构建校验和每周链接巡检。 | Eleven repositories, 345 entries, bilingual READMEs per repo, catalog JSON sources, 9 unit tests per repo, build checks and a weekly link check. |
+| 具体实现 / Contribution | 逐条核对规范链接与定位：Agent Skills 28、Agent Harness 32、上下文工程 25、记忆 33、评测 41、本地 AI 39、LLM 推理 32、AI 科学家 30、合成数据 31、Agent 协议 25、时间序列 29；345 条链接实测通过。 | Canonical links and positioning checked entry by entry: Agent Skills 28, agent harnesses 32, context engineering 25, memory 33, evals 41, local AI 39, reasoning 32, AI scientists 30, synthetic data 31, agent protocols 25, time series 29; all 345 links live-checked. |
 | 环境 / Environment | Python 3.11+ 标准库；无需第三方依赖。 | Python 3.11+ standard library only; no third-party dependencies. |
 | 边界 / Limits | 清单用于导航与选型，不对每个项目做独立安全审计或性能复测。 | The lists support navigation and selection; they do not independently security-audit or benchmark each project. |
 
