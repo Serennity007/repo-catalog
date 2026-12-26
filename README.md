@@ -6,7 +6,7 @@ Find a tool by task, then browse the complete public repository index.
 
 [Profile](https://github.com/Serennity007) · [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Full index / 全量索引](docs/catalog.md) · [Maintenance / 维护说明](docs/maintenance.md)
 
-> Checked: **2026-12-26 (Asia/Shanghai)** · **371 public repositories** · 126 with files · 3 README guides · 242 placeholders · 0 empty.
+> Checked: **2026-12-26 (Asia/Shanghai)** · **373 public repositories** · 128 with files · 3 README guides · 242 placeholders · 0 empty.
 
 ## Six focus projects
 
@@ -16,7 +16,7 @@ Find a tool by task, then browse the complete public repository index.
 | [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) | Keep source locations, bounded flow evidence and human decisions together. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#audit) |
 | [agent-trace](https://github.com/Serennity007/agent-trace) | Inspect tokens, tool calls and estimated costs from local coding-agent logs. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#agent-trace) |
 | [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) | Write supplied Chinese translations into the paper's PDF coordinates and inspect the result. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#paper) |
-| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | From local runtimes, reasoning and memory to evaluation, synthetic data and autonomous research, six bilingual collections map the layers of building AI systems. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#memory) |
+| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | From local runtimes and agent protocols to reasoning, memory, evaluation, synthetic data, time-series models and autonomous research, eight bilingual collections map the layers of building AI systems. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#memory) |
 | [taotao-futures-research](https://github.com/Serennity007/taotao-futures-research) | Compare sectors with explicit common windows, information cutoffs and sample coverage. | [First run](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#futures) |
 
 [Inputs, outputs and first runs / 输入、输出与首次运行](docs/projects.md) · [Maintenance priorities / 维护分级](docs/lifecycle.md)
@@ -48,12 +48,12 @@ Find a tool by task, then browse the complete public repository index.
 | [科研 · 论文 · 演示文稿](docs/catalog.md#research) | 6 | 6 |
 | [AI 工具清单 · 精选合集](docs/catalog.md#ai-lists) | 4 | 4 |
 | [命令行与 npm 工具](docs/catalog.md#cli) | 65 | 6 |
-| [AI 编码 · Agent · Skills](docs/catalog.md#agents) | 45 | 25 |
+| [AI 编码 · Agent · Skills](docs/catalog.md#agents) | 46 | 26 |
 | [学习路线 · 速查表 · 备考](docs/catalog.md#learning) | 43 | 3 |
 | [后端 · 基础设施 · 数据](docs/catalog.md#infra) | 26 | 1 |
 | [前端 · 设计 · 图形 · 视频](docs/catalog.md#frontend) | 28 | 9 |
 | [语言与运行时生态](docs/catalog.md#languages) | 19 | 0 |
-| [开发者资源索引](docs/catalog.md#resources) | 45 | 8 |
+| [开发者资源索引](docs/catalog.md#resources) | 46 | 9 |
 | [其他](docs/catalog.md#other) | 23 | 11 |
 | [转载 · 镜像](docs/catalog.md#mirrors) | 16 | 16 |
 | [Fork · 上游项目](docs/catalog.md#forks) | 19 | 19 |
@@ -64,13 +64,13 @@ Find a tool by task, then browse the complete public repository index.
 | Project / 项目 | Pushed / 推送日期（北京时间） |
 | --- | --- |
 | [Serennity007-portfolio](https://github.com/Serennity007/Serennity007-portfolio) | 2026-12-26 |
+| [awesome-agent-evals](https://github.com/Serennity007/awesome-agent-evals) | 2026-12-26 |
 | [awesome-synthetic-data](https://github.com/Serennity007/awesome-synthetic-data) | 2026-12-26 |
 | [awesome-ai-scientists](https://github.com/Serennity007/awesome-ai-scientists) | 2026-12-26 |
 | [awesome-llm-reasoning](https://github.com/Serennity007/awesome-llm-reasoning) | 2026-12-26 |
 | [awesome-local-ai](https://github.com/Serennity007/awesome-local-ai) | 2026-12-26 |
-| [awesome-agent-evals](https://github.com/Serennity007/awesome-agent-evals) | 2026-12-26 |
 | [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 2026-12-26 |
-| [murmurbay](https://github.com/Serennity007/murmurbay) | 2026-12-26 |
+| [awesome-time-series-foundation-models](https://github.com/Serennity007/awesome-time-series-foundation-models) | 2026-12-26 |
 
 ## Update and verify
 

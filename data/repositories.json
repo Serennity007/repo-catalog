@@ -542,13 +542,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T11:45:46Z",
+      "pushed_at": "2026-12-26T12:48:07Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "fc8b783fc94aa144f806104a62336216d2f76967",
+        "tree_sha": "d7b3a165b4b1010f408099c0a0288f797fd6a99d",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -591,13 +591,37 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T11:45:39Z",
+      "pushed_at": "2026-12-26T12:47:29Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "db7fcf461536a67476a26484ae7b341c58dab611",
+        "tree_sha": "6502bec514158d25d560df9eb274ab32a758a30c",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "scripts/check_links.py",
+          "tests/test_catalog.py"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
+      "name": "awesome-agent-protocols",
+      "url": "https://github.com/Serennity007/awesome-agent-protocols",
+      "description": "Bilingual map of agent interoperability protocols: MCP, A2A, ACP, AG-UI and AP2 specifications, official SDKs and frameworks. 25 entries, live link checks, 9 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T12:47:05Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 11,
+        "tree_sha": "9b64be2d80b5f7334a051c74e38ad0f6093b4628",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -885,13 +909,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T11:45:58Z",
+      "pushed_at": "2026-12-26T12:47:45Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "f90f78fe19500c2676db5276abcf56b1b84e37f2",
+        "tree_sha": "0716598a7344aa4f0c599d399e07ff338f49f938",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -2081,13 +2105,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T11:45:54Z",
+      "pushed_at": "2026-12-26T12:47:42Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "6b3025419b901cc9607ecd4aa73b9f1ee29ee785",
+        "tree_sha": "2cc86242ecf08098d27b5c02cbb1120c308cc446",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -2124,13 +2148,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T11:45:50Z",
+      "pushed_at": "2026-12-26T12:47:38Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "4dc490c841a553d03935bf8732a730a424a26122",
+        "tree_sha": "ea4ff7d01e62b939dd99baf519177d408e261036",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -3126,13 +3150,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T11:46:08Z",
+      "pushed_at": "2026-12-26T12:47:50Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "c0e30cedc6b9b0430062cc7bb905a27e9f79b872",
+        "tree_sha": "705b60b185f6d7111039f5b29032934b05f0c7a1",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -3278,6 +3302,30 @@
         "files": 2,
         "tree_sha": "9d3182af61d505b23980848608fff6c268ee6fb8",
         "evidence": [],
+        "readme_path": "README.md"
+      }
+    },
+    {
+      "name": "awesome-time-series-foundation-models",
+      "url": "https://github.com/Serennity007/awesome-time-series-foundation-models",
+      "description": "Bilingual catalog of pretrained time-series foundation models, forecasting libraries, benchmarks and papers. 29 entries, live link checks, 9 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T12:47:18Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 11,
+        "tree_sha": "78e4325c9d8657da25ff042872b6bdcc1444f654",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "scripts/check_links.py",
+          "tests/test_catalog.py"
+        ],
         "readme_path": "README.md"
       }
     },
@@ -6444,18 +6492,18 @@
     {
       "name": "murmurbay",
       "url": "https://github.com/Serennity007/murmurbay",
-      "description": "One sentence in, a bay of self-interested AI residents out. Open-source multi-agent social simulator: zero runtime deps, deterministic, optional LLM voices, counterfactual stones.",
+      "description": "One sentence in, a bay of self-interested AI residents out. Open-source multi-agent social simulator: 4 scenario packs, 24-seed Parallel Bays scan, counterfactual stones, zero runtime deps, optional LLM voices.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T11:43:38Z",
+      "pushed_at": "2026-12-26T12:44:51Z",
       "stars": 0,
       "language": "JavaScript",
       "inspection": {
         "state": "content",
-        "files": 36,
-        "tree_sha": "17c48991fd21ef76eabb0114c599f32def87719b",
+        "files": 38,
+        "tree_sha": "8c4d2948171cf0022f5e89a314d71db65bf2adbd",
         "evidence": [
           ".nojekyll",
           "app.js",
@@ -6945,13 +6993,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T10:15:31Z",
+      "pushed_at": "2026-12-26T11:51:04Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 23,
-        "tree_sha": "84fac8c3aa36595940ec49003508da9aefc81701",
+        "tree_sha": "30c5add2ae23ce7586f0f89af43c1ef21601d812",
         "evidence": [
           "data/featured.json",
           "data/projects.json",
@@ -7063,13 +7111,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T11:47:05Z",
+      "pushed_at": "2026-12-26T12:48:32Z",
       "stars": 2,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 10,
-        "tree_sha": "62f92ca52d8ae7b092b6925cba4e2e276719b95c",
+        "tree_sha": "db85d0166fcdbba65137712a22d2e53ef2f077f8",
         "evidence": [
           "CONTEXT.md",
           "docs/adr/0001-language-reduction-en-zh.md",
@@ -7086,13 +7134,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T11:46:49Z",
+      "pushed_at": "2026-12-26T12:48:15Z",
       "stars": 2,
       "language": "HTML",
       "inspection": {
         "state": "content",
         "files": 42,
-        "tree_sha": "226bffcd7aed016308e08f5c60801e8ed71e8a8c",
+        "tree_sha": "2695fbd327df231d0a171df15fedfea7c3553823",
         "evidence": [
           "404.html",
           "assets/featured.css",

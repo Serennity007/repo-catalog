@@ -2,7 +2,7 @@
 
 [导航首页](../README.zh-CN.md) · [English](../README.md) · [分类规则与维护](maintenance.md) · [维护优先级](lifecycle.md)
 
-核对日期：2026-12-26（北京时间）。共 371 个公开仓库；在页面内搜索仓库名即可定位。
+核对日期：2026-12-26（北京时间）。共 373 个公开仓库；在页面内搜索仓库名即可定位。
 
 ✅ 含文件内容 · 📖 README 文档库 · 🟡 占位 · ⚪ 空仓库；🔗 Fork · 🪞 自述转载。文件数不代表功能已验证。
 
@@ -169,7 +169,7 @@
 
 ## AI 编码 · Agent · Skills
 
-45 个仓库。
+46 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
@@ -178,6 +178,7 @@
 | [awesome-agent-evals](https://github.com/Serennity007/awesome-agent-evals) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to LLM agent benchmarks, evaluation frameworks and observability tools. 41 entries, live link checks, 9 tests. |
 | [awesome-agent-interview](https://github.com/Serennity007/awesome-agent-interview) | ✅ 文件内容 | 按需 / On demand | 🔥 Agent 八股文 · 242 questions · 162 curated repos · 64 papers · 14 system designs. Chinese answers + follow-ups + roadmap. Stop memorizing, start passing. |
 | [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | ✅ 文件内容 | 重点 / Focus | Curated bilingual map of agent memory layers, temporal graphs, benchmarks and papers. 33 entries, live link checks, 9 tests. |
+| [awesome-agent-protocols](https://github.com/Serennity007/awesome-agent-protocols) | ✅ 文件内容 | 按需 / On demand | Bilingual map of agent interoperability protocols: MCP, A2A, ACP, AG-UI and AP2 specifications, official SDKs and frameworks. 25 entries, live link checks, 9 tests. |
 | [awesome-ai-agents](https://github.com/Serennity007/awesome-ai-agents) | ✅ 文件内容 | 按需 / On demand | 🤖 12 skills for building production AI agents. LangChain, AutoGPT, CrewAI patterns. |
 | [awesome-ai-alignment](https://github.com/Serennity007/awesome-ai-alignment) | ✅ 文件内容 | 按需 / On demand | 12 AI safety and alignment skills - RLHF, red teaming, multimodal safety, evaluation |
 | [awesome-ai-rules](https://github.com/Serennity007/awesome-ai-rules) | ✅ 文件内容 | 按需 / On demand | 🧠 20 production AI coding rules for Cursor, Claude Code, Kimi Code, Copilot. Copy-paste config. |
@@ -375,7 +376,7 @@
 
 ## 开发者资源索引
 
-45 个仓库。
+46 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
@@ -387,6 +388,7 @@
 | [awesome-local-ai](https://github.com/Serennity007/awesome-local-ai) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to local AI runtimes, desktop apps, on-device inference and fine-tuning. 39 entries, live link checks, 9 tests. |
 | [awesome-synthetic-data](https://github.com/Serennity007/awesome-synthetic-data) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to generating, curating, labeling and evaluating synthetic data. 31 entries, live link checks, 9 tests. |
 | [awesome-tech-podcasts](https://github.com/Serennity007/awesome-tech-podcasts) | ✅ 文件内容 | 按需 / On demand | Awesome awesome-tech-podcasts collection |
+| [awesome-time-series-foundation-models](https://github.com/Serennity007/awesome-time-series-foundation-models) | ✅ 文件内容 | 按需 / On demand | Bilingual catalog of pretrained time-series foundation models, forecasting libraries, benchmarks and papers. 29 entries, live link checks, 9 tests. |
 | [awesome-chatgpt-plugins](https://github.com/Serennity007/awesome-chatgpt-plugins) | 🟡 占位 | 待评估 / Pending | Best ChatGPT plugins |
 | [awesome-chrome-extensions](https://github.com/Serennity007/awesome-chrome-extensions) | 🟡 占位 | 待评估 / Pending | Best Chrome extensions for developers |
 | [awesome-crypto-tools](https://github.com/Serennity007/awesome-crypto-tools) | 🟡 占位 | 待评估 / Pending | Cryptography tools |
@@ -438,7 +440,7 @@
 | [github-stars-analysis](https://github.com/Serennity007/github-stars-analysis) | ✅ 文件内容 | 按需 / On demand | Data-driven analysis of GitHub star trends - what makes repos go viral. |
 | [house-value-cn](https://github.com/Serennity007/house-value-cn) | ✅ 文件内容 | 按需 / On demand | A browser-only Chinese housing valuation demo with fictional sample data. |
 | [huachen-securities-law](https://github.com/Serennity007/huachen-securities-law) | ✅ 文件内容 | 按需 / On demand | 证券交易法律制度 · 华辰科技课堂模拟游戏 |
-| [murmurbay](https://github.com/Serennity007/murmurbay) | ✅ 文件内容 | 按需 / On demand | One sentence in, a bay of self-interested AI residents out. Open-source multi-agent social simulator: zero runtime deps, deterministic, optional LLM voices, counterfactual stones. |
+| [murmurbay](https://github.com/Serennity007/murmurbay) | ✅ 文件内容 | 按需 / On demand | One sentence in, a bay of self-interested AI residents out. Open-source multi-agent social simulator: 4 scenario packs, 24-seed Parallel Bays scan, counterfactual stones, zero runt |
 | [my-dotfiles](https://github.com/Serennity007/my-dotfiles) | ✅ 文件内容 | 按需 / On demand | Developer environment configs - Zsh, Git, VS Code, Neovim, Tmux. |
 | [pure-ai-proofs](https://github.com/Serennity007/pure-ai-proofs) | ✅ 文件内容 | 按需 / On demand | Pure AI proofs (Lean 4.36, zero Mathlib, zero sorry): Fermat's little theorem, infinitude of primes p=1 (mod 3) and p=1 (mod 4), p=3 (mod 4), irrationality of sqrt(p), fundamental  |
 | [sun-ge-style](https://github.com/Serennity007/sun-ge-style) | ✅ 文件内容 | 按需 / On demand | 孙哥体写作 Skill：413 句逐句测量提炼 7 条硬规则、3 组对照公式与 8 条自检清单，附 4 轮对抗评审验证 |
