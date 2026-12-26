@@ -537,21 +537,22 @@
     {
       "name": "awesome-agent-evals",
       "url": "https://github.com/Serennity007/awesome-agent-evals",
-      "description": "Bilingual guide to LLM agent benchmarks, evaluation frameworks and observability tools. 38 entries, 8 tests.",
+      "description": "Bilingual guide to LLM agent benchmarks, evaluation frameworks and observability tools. 41 entries, live link checks, 9 tests.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T09:21:38Z",
+      "pushed_at": "2026-12-26T11:45:46Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 9,
-        "tree_sha": "094c564a795f26cfb607f43052b565927d3fc920",
+        "files": 11,
+        "tree_sha": "fc8b783fc94aa144f806104a62336216d2f76967",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
+          "scripts/check_links.py",
           "tests/test_catalog.py"
         ],
         "readme_path": "README.md"
@@ -585,21 +586,22 @@
     {
       "name": "awesome-agent-memory",
       "url": "https://github.com/Serennity007/awesome-agent-memory",
-      "description": "Curated bilingual map of agent memory layers, temporal knowledge graphs, benchmarks and foundational papers. 29 entries, 8 tests.",
+      "description": "Curated bilingual map of agent memory layers, temporal graphs, benchmarks and papers. 33 entries, live link checks, 9 tests.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T09:21:26Z",
+      "pushed_at": "2026-12-26T11:45:39Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 9,
-        "tree_sha": "1da99df32c98af00e8c7b3d24e79371c96296aaa",
+        "files": 11,
+        "tree_sha": "db7fcf461536a67476a26484ae7b341c58dab611",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
+          "scripts/check_links.py",
           "tests/test_catalog.py"
         ],
         "readme_path": "README.md"
@@ -878,21 +880,22 @@
     {
       "name": "awesome-ai-scientists",
       "url": "https://github.com/Serennity007/awesome-ai-scientists",
-      "description": "Open autonomous research systems, deep-research tools, scientific benchmarks and domain agents. 25 entries, 8 tests.",
+      "description": "Open autonomous research systems, deep research, scientific benchmarks, skills and domain agents. 30 entries, live link checks, 9 tests.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T10:11:25Z",
+      "pushed_at": "2026-12-26T11:45:58Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 9,
-        "tree_sha": "b9e162a7edb4ad0d1dfc70e97936b276d4960572",
+        "files": 11,
+        "tree_sha": "f90f78fe19500c2676db5276abcf56b1b84e37f2",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
+          "scripts/check_links.py",
           "tests/test_catalog.py"
         ],
         "readme_path": "README.md"
@@ -2073,21 +2076,22 @@
     {
       "name": "awesome-llm-reasoning",
       "url": "https://github.com/Serennity007/awesome-llm-reasoning",
-      "description": "Open reasoning models, RLVR post-training frameworks, inference-time compute and benchmarks. 29 entries, 8 tests.",
+      "description": "Open reasoning models, RLVR post-training, inference-time compute and benchmarks. 32 entries, live link checks, 9 tests.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T10:11:08Z",
+      "pushed_at": "2026-12-26T11:45:54Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 9,
-        "tree_sha": "28a50adc74882c18bcb4710b40c4b88e8078797d",
+        "files": 11,
+        "tree_sha": "6b3025419b901cc9607ecd4aa73b9f1ee29ee785",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
+          "scripts/check_links.py",
           "tests/test_catalog.py"
         ],
         "readme_path": "README.md"
@@ -2115,21 +2119,22 @@
     {
       "name": "awesome-local-ai",
       "url": "https://github.com/Serennity007/awesome-local-ai",
-      "description": "Bilingual guide to local LLM runtimes, desktop apps, on-device inference and fine-tuning tools. 35 entries, 8 tests.",
+      "description": "Bilingual guide to local AI runtimes, desktop apps, on-device inference and fine-tuning. 39 entries, live link checks, 9 tests.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T10:10:54Z",
+      "pushed_at": "2026-12-26T11:45:50Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 9,
-        "tree_sha": "82c1a370641c8dc1979757a5d8b2d6d1216da904",
+        "files": 11,
+        "tree_sha": "4dc490c841a553d03935bf8732a730a424a26122",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
+          "scripts/check_links.py",
           "tests/test_catalog.py"
         ],
         "readme_path": "README.md"
@@ -3116,21 +3121,22 @@
     {
       "name": "awesome-synthetic-data",
       "url": "https://github.com/Serennity007/awesome-synthetic-data",
-      "description": "Bilingual guide to generating, curating, labeling and evaluating synthetic data for LLMs and ML. 27 entries, 8 tests.",
+      "description": "Bilingual guide to generating, curating, labeling and evaluating synthetic data. 31 entries, live link checks, 9 tests.",
       "private": false,
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T10:11:54Z",
+      "pushed_at": "2026-12-26T11:46:08Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
-        "files": 9,
-        "tree_sha": "a468e0107fce45fe621363e62d49b9a408c766d5",
+        "files": 11,
+        "tree_sha": "c0e30cedc6b9b0430062cc7bb905a27e9f79b872",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
+          "scripts/check_links.py",
           "tests/test_catalog.py"
         ],
         "readme_path": "README.md"
@@ -6436,6 +6442,31 @@
       }
     },
     {
+      "name": "murmurbay",
+      "url": "https://github.com/Serennity007/murmurbay",
+      "description": "One sentence in, a bay of self-interested AI residents out. Open-source multi-agent social simulator: zero runtime deps, deterministic, optional LLM voices, counterfactual stones.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-26T11:43:38Z",
+      "stars": 0,
+      "language": "JavaScript",
+      "inspection": {
+        "state": "content",
+        "files": 36,
+        "tree_sha": "17c48991fd21ef76eabb0114c599f32def87719b",
+        "evidence": [
+          ".nojekyll",
+          "app.js",
+          "assets/cover.html",
+          "assets/favicon.svg",
+          "assets/logo.svg"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "my-dotfiles",
       "url": "https://github.com/Serennity007/my-dotfiles",
       "description": "Developer environment configs - Zsh, Git, VS Code, Neovim, Tmux.",
@@ -6914,13 +6945,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T09:35:00Z",
+      "pushed_at": "2026-12-26T10:15:31Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 23,
-        "tree_sha": "2db76d1d7aedc489fa8dbcd8e8f297f54b02e283",
+        "tree_sha": "84fac8c3aa36595940ec49003508da9aefc81701",
         "evidence": [
           "data/featured.json",
           "data/projects.json",
@@ -7032,13 +7063,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T10:12:25Z",
+      "pushed_at": "2026-12-26T11:47:05Z",
       "stars": 2,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 10,
-        "tree_sha": "29dd36b9e8c1b61c1ed8d8b88c0716d94443f063",
+        "tree_sha": "62f92ca52d8ae7b092b6925cba4e2e276719b95c",
         "evidence": [
           "CONTEXT.md",
           "docs/adr/0001-language-reduction-en-zh.md",
@@ -7055,13 +7086,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T09:25:42Z",
+      "pushed_at": "2026-12-26T11:46:49Z",
       "stars": 2,
       "language": "HTML",
       "inspection": {
         "state": "content",
         "files": 42,
-        "tree_sha": "b1dc38f950f346194b384029bc4e520cc8ee1991",
+        "tree_sha": "226bffcd7aed016308e08f5c60801e8ed71e8a8c",
         "evidence": [
           "404.html",
           "assets/featured.css",

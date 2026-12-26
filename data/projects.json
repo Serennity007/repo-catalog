@@ -181,24 +181,24 @@
       "anchor": "memory",
       "symbol": "05",
       "title": {
-        "zh": "Agent 记忆与评测合集",
-        "en": "Agent memory and evaluation collections"
+        "zh": "AI Builder 合集矩阵",
+        "en": "AI Builder collection series"
       },
       "problem": {
-        "zh": "给 Agent 选记忆后端和评测工具时，把记忆层、时序图谱、基准、评测框架与可观测性工具放进同一张可核对的地图。",
-        "en": "Choose a memory backend and evaluation stack from one verifiable map of memory layers, temporal graphs, benchmarks, frameworks and observability tools."
+        "zh": "从本地运行、推理与记忆，到评测、合成数据和自主科研，用六个双语合集把构建 AI 系统的主要层放进同一张可核对的地图。",
+        "en": "From local runtimes, reasoning and memory to evaluation, synthetic data and autonomous research, six bilingual collections map the layers of building AI systems."
       },
       "inputs": {
         "zh": "公开仓库与论文链接；无需安装清单内项目即可阅读。",
         "en": "Public repository and paper links; no need to install any listed project to read the map."
       },
       "outputs": {
-        "zh": "中英双语 README、catalog JSON 数据源与 8 项单元测试。",
-        "en": "Bilingual README files, catalog JSON sources and 8 unit tests."
+        "zh": "6 个仓库、206 条、每仓库中英双语 README、catalog JSON 数据源、9 项单元测试、构建校验和每周链接巡检。",
+        "en": "Six repositories, 206 entries, bilingual READMEs per repo, catalog JSON sources, 9 unit tests per repo, build checks and a weekly link check."
       },
       "contribution": {
-        "zh": "逐条核对规范链接与定位；记录 29 条记忆条目、38 条评测条目及 2026-12-26 的 Star 快照。",
-        "en": "Canonical links and positioning checked entry by entry; 29 memory entries, 38 evaluation entries and a dated star snapshot."
+        "zh": "逐条核对规范链接与定位：记忆 33、评测 41、本地 AI 39、LLM 推理 32、AI 科学家 30、合成数据 31；206 条链接实测通过。",
+        "en": "Canonical links and positioning checked entry by entry: memory 33, evals 41, local AI 39, reasoning 32, AI scientists 30, synthetic data 31; all 206 links live-checked."
       },
       "environment": {
         "zh": "Python 3.11+ 标准库；无需第三方依赖。",
@@ -215,8 +215,8 @@
         "python -m unittest discover -s tests -v"
       ],
       "expected": {
-        "zh": "输出 OK；8 项测试在 Python 3.11 与 3.13 上通过。",
-        "en": "Prints OK; 8 tests pass on Python 3.11 and 3.13."
+        "zh": "输出 OK；9 项测试在 Python 3.11 与 3.13 上通过。",
+        "en": "Prints OK; 9 tests pass on Python 3.11 and 3.13."
       }
     },
     {

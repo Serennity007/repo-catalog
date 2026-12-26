@@ -6,7 +6,7 @@
 
 [Profile](https://github.com/Serennity007) · [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Full index / 全量索引](docs/catalog.md) · [Maintenance / 维护说明](docs/maintenance.md)
 
-> 核对日期：**2026-12-26（北京时间）** · **370 个公开仓库** · 125 个含文件内容 · 3 个 README 文档库 · 242 个占位 · 0 个空仓库。
+> 核对日期：**2026-12-26（北京时间）** · **371 个公开仓库** · 126 个含文件内容 · 3 个 README 文档库 · 242 个占位 · 0 个空仓库。
 
 ## 六个重点项目
 
@@ -16,7 +16,7 @@
 | [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) | 让安全审查保留源码位置、有限流向证据和人工复核结论。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#audit) |
 | [agent-trace](https://github.com/Serennity007/agent-trace) | 从编码 Agent 的本地日志查看 token、工具调用和成本估算。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#agent-trace) |
 | [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) | 在保留论文版面坐标的前提下，把已有中文译文写回 PDF 并检查。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#paper) |
-| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 给 Agent 选记忆后端和评测工具时，把记忆层、时序图谱、基准、评测框架与可观测性工具放进同一张可核对的地图。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#memory) |
+| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 从本地运行、推理与记忆，到评测、合成数据和自主科研，用六个双语合集把构建 AI 系统的主要层放进同一张可核对的地图。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#memory) |
 | [taotao-futures-research](https://github.com/Serennity007/taotao-futures-research) | 在共同区间、信息时点与样本覆盖明确的条件下比较产业板块。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#futures) |
 
 [Inputs, outputs and first runs / 输入、输出与首次运行](docs/projects.md) · [Maintenance priorities / 维护分级](docs/lifecycle.md)
@@ -54,7 +54,7 @@
 | [前端 · 设计 · 图形 · 视频](docs/catalog.md#frontend) | 28 | 9 |
 | [语言与运行时生态](docs/catalog.md#languages) | 19 | 0 |
 | [开发者资源索引](docs/catalog.md#resources) | 45 | 8 |
-| [其他](docs/catalog.md#other) | 22 | 10 |
+| [其他](docs/catalog.md#other) | 23 | 11 |
 | [转载 · 镜像](docs/catalog.md#mirrors) | 16 | 16 |
 | [Fork · 上游项目](docs/catalog.md#forks) | 19 | 19 |
 | [个人主页 · 导航](docs/catalog.md#home) | 2 | 2 |
@@ -63,14 +63,14 @@
 
 | Project / 项目 | Pushed / 推送日期（北京时间） |
 | --- | --- |
+| [Serennity007-portfolio](https://github.com/Serennity007/Serennity007-portfolio) | 2026-12-26 |
 | [awesome-synthetic-data](https://github.com/Serennity007/awesome-synthetic-data) | 2026-12-26 |
 | [awesome-ai-scientists](https://github.com/Serennity007/awesome-ai-scientists) | 2026-12-26 |
 | [awesome-llm-reasoning](https://github.com/Serennity007/awesome-llm-reasoning) | 2026-12-26 |
 | [awesome-local-ai](https://github.com/Serennity007/awesome-local-ai) | 2026-12-26 |
-| [resume](https://github.com/Serennity007/resume) | 2026-12-26 |
-| [Serennity007-portfolio](https://github.com/Serennity007/Serennity007-portfolio) | 2026-12-26 |
 | [awesome-agent-evals](https://github.com/Serennity007/awesome-agent-evals) | 2026-12-26 |
 | [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 2026-12-26 |
+| [murmurbay](https://github.com/Serennity007/murmurbay) | 2026-12-26 |
 
 ## 更新与校验
 

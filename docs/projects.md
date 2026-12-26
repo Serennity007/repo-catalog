@@ -16,7 +16,7 @@ Clone into a new directory. For Python projects, create and activate a dedicated
 | [xss-audit-desktop](https://github.com/Serennity007/xss-audit-desktop) | 让安全审查保留源码位置、有限流向证据和人工复核结论。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#audit) |
 | [agent-trace](https://github.com/Serennity007/agent-trace) | 从编码 Agent 的本地日志查看 token、工具调用和成本估算。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#agent-trace) |
 | [paper-zh-translation](https://github.com/Serennity007/paper-zh-translation) | 在保留论文版面坐标的前提下，把已有中文译文写回 PDF 并检查。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#paper) |
-| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 给 Agent 选记忆后端和评测工具时，把记忆层、时序图谱、基准、评测框架与可观测性工具放进同一张可核对的地图。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#memory) |
+| [awesome-agent-memory](https://github.com/Serennity007/awesome-agent-memory) | 从本地运行、推理与记忆，到评测、合成数据和自主科研，用六个双语合集把构建 AI 系统的主要层放进同一张可核对的地图。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#memory) |
 | [taotao-futures-research](https://github.com/Serennity007/taotao-futures-research) | 在共同区间、信息时点与样本覆盖明确的条件下比较产业板块。 | [首次运行](https://github.com/Serennity007/repo-catalog/blob/main/docs/projects.md#futures) |
 
 <a id="quant"></a>
@@ -129,16 +129,16 @@ python tests/smoke_test.py
 
 <a id="memory"></a>
 
-## Agent 记忆与评测合集 / Agent memory and evaluation collections
+## AI Builder 合集矩阵 / AI Builder collection series
 
 `awesome-agent-memory` · 默认分支 / default branch: `main`
 
 | 项目说明 / Field | 中文 | English |
 | --- | --- | --- |
-| 用途 / Purpose | 给 Agent 选记忆后端和评测工具时，把记忆层、时序图谱、基准、评测框架与可观测性工具放进同一张可核对的地图。 | Choose a memory backend and evaluation stack from one verifiable map of memory layers, temporal graphs, benchmarks, frameworks and observability tools. |
+| 用途 / Purpose | 从本地运行、推理与记忆，到评测、合成数据和自主科研，用六个双语合集把构建 AI 系统的主要层放进同一张可核对的地图。 | From local runtimes, reasoning and memory to evaluation, synthetic data and autonomous research, six bilingual collections map the layers of building AI systems. |
 | 输入 / Input | 公开仓库与论文链接；无需安装清单内项目即可阅读。 | Public repository and paper links; no need to install any listed project to read the map. |
-| 输出 / Output | 中英双语 README、catalog JSON 数据源与 8 项单元测试。 | Bilingual README files, catalog JSON sources and 8 unit tests. |
-| 具体实现 / Contribution | 逐条核对规范链接与定位；记录 29 条记忆条目、38 条评测条目及 2026-12-26 的 Star 快照。 | Canonical links and positioning checked entry by entry; 29 memory entries, 38 evaluation entries and a dated star snapshot. |
+| 输出 / Output | 6 个仓库、206 条、每仓库中英双语 README、catalog JSON 数据源、9 项单元测试、构建校验和每周链接巡检。 | Six repositories, 206 entries, bilingual READMEs per repo, catalog JSON sources, 9 unit tests per repo, build checks and a weekly link check. |
+| 具体实现 / Contribution | 逐条核对规范链接与定位：记忆 33、评测 41、本地 AI 39、LLM 推理 32、AI 科学家 30、合成数据 31；206 条链接实测通过。 | Canonical links and positioning checked entry by entry: memory 33, evals 41, local AI 39, reasoning 32, AI scientists 30, synthetic data 31; all 206 links live-checked. |
 | 环境 / Environment | Python 3.11+ 标准库；无需第三方依赖。 | Python 3.11+ standard library only; no third-party dependencies. |
 | 边界 / Limits | 清单用于导航与选型，不对每个项目做独立安全审计或性能复测。 | The lists support navigation and selection; they do not independently security-audit or benchmark each project. |
 
@@ -149,7 +149,7 @@ python scripts/build.py --check
 python -m unittest discover -s tests -v
 ```
 
-**成功时 / Expected:** 输出 OK；8 项测试在 Python 3.11 与 3.13 上通过。 Prints OK; 8 tests pass on Python 3.11 and 3.13.
+**成功时 / Expected:** 输出 OK；9 项测试在 Python 3.11 与 3.13 上通过。 Prints OK; 9 tests pass on Python 3.11 and 3.13.
 
 [完整指南 / Guide](https://github.com/Serennity007/awesome-agent-memory) · [验证及变更范围 / Evidence](https://github.com/Serennity007/awesome-agent-memory/actions)
 
