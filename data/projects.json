@@ -185,20 +185,20 @@
         "en": "AI Builder collection series"
       },
       "problem": {
-        "zh": "从 2026 最热的 Agent Skills、Harness 与上下文工程，到本地运行、协议、推理、记忆、评测、合成数据、时间序列和自主科研，用十一个双语合集把构建 AI 系统的主要层放进同一张可核对的地图。",
-        "en": "From 2026's hottest Agent Skills, harnesses and context engineering to local runtimes, protocols, reasoning, memory, evaluation, synthetic data, time series and autonomous research, eleven bilingual collections map the layers of building AI systems."
+        "zh": "从 2026 最热的 Agent Skills、Harness、上下文工程，到生成式 UI、AI 创作生产、本地运行、协议、推理、记忆、评测、合成数据、时间序列和自主科研，用十三个双语合集把构建 AI 系统的主要层放进同一张可核对的地图。",
+        "en": "From 2026's hottest Agent Skills, harnesses, context engineering, generative UI and AI creative production to local runtimes, protocols, reasoning, memory, evaluation, synthetic data, time series and autonomous research, thirteen bilingual collections map the layers of building AI systems."
       },
       "inputs": {
         "zh": "公开仓库与论文链接；无需安装清单内项目即可阅读。",
         "en": "Public repository and paper links; no need to install any listed project to read the map."
       },
       "outputs": {
-        "zh": "11 个仓库、345 条、每仓库中英双语 README、catalog JSON 数据源、9 项单元测试、构建校验和每周链接巡检。",
-        "en": "Eleven repositories, 345 entries, bilingual READMEs per repo, catalog JSON sources, 9 unit tests per repo, build checks and a weekly link check."
+        "zh": "13 个仓库、400 条、每仓库中英双语 README、catalog JSON 数据源、9 项单元测试、构建校验和每周链接巡检。",
+        "en": "Thirteen repositories, 400 entries, bilingual READMEs per repo, catalog JSON sources, 9 unit tests per repo, build checks and a weekly link check."
       },
       "contribution": {
-        "zh": "逐条核对规范链接与定位：Agent Skills 28、Agent Harness 32、上下文工程 25、记忆 33、评测 41、本地 AI 39、LLM 推理 32、AI 科学家 30、合成数据 31、Agent 协议 25、时间序列 29；345 条链接实测通过。",
-        "en": "Canonical links and positioning checked entry by entry: Agent Skills 28, agent harnesses 32, context engineering 25, memory 33, evals 41, local AI 39, reasoning 32, AI scientists 30, synthetic data 31, agent protocols 25, time series 29; all 345 links live-checked."
+        "zh": "逐条核对规范链接与定位：Agent Skills 28、Agent Harness 32、上下文工程 25、生成式 UI 25、AI 创作生产 30、记忆 33、评测 41、本地 AI 39、LLM 推理 32、AI 科学家 30、合成数据 31、Agent 协议 25、时间序列 29；400 条链接实测通过。",
+        "en": "Canonical links and positioning checked entry by entry: Agent Skills 28, agent harnesses 32, context engineering 25, generative UI 25, AI creative production 30, memory 33, evals 41, local AI 39, reasoning 32, AI scientists 30, synthetic data 31, agent protocols 25, time series 29; all 400 links live-checked."
       },
       "environment": {
         "zh": "Python 3.11+ 标准库；无需第三方依赖。",

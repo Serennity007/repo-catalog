@@ -2,7 +2,7 @@
 
 [导航首页](../README.zh-CN.md) · [English](../README.md) · [分类规则与维护](maintenance.md) · [维护优先级](lifecycle.md)
 
-核对日期：2026-12-27（北京时间）。共 376 个公开仓库；在页面内搜索仓库名即可定位。
+核对日期：2026-12-27（北京时间）。共 378 个公开仓库；在页面内搜索仓库名即可定位。
 
 ✅ 含文件内容 · 📖 README 文档库 · 🟡 占位 · ⚪ 空仓库；🔗 Fork · 🪞 自述转载。文件数不代表功能已验证。
 
@@ -169,7 +169,7 @@
 
 ## AI 编码 · Agent · Skills
 
-48 个仓库。
+49 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
@@ -183,6 +183,7 @@
 | [awesome-agent-skill-packs](https://github.com/Serennity007/awesome-agent-skill-packs) | ✅ 文件内容 | 按需 / On demand | Bilingual catalog of 2026's hottest Agent Skills: official catalogs plus engineering, design, research, security and knowledge-work SKILL.md packs. 28 entries, live link checks, 9  |
 | [awesome-ai-agents](https://github.com/Serennity007/awesome-ai-agents) | ✅ 文件内容 | 按需 / On demand | 🤖 12 skills for building production AI agents. LangChain, AutoGPT, CrewAI patterns. |
 | [awesome-ai-alignment](https://github.com/Serennity007/awesome-ai-alignment) | ✅ 文件内容 | 按需 / On demand | 12 AI safety and alignment skills - RLHF, red teaming, multimodal safety, evaluation |
+| [awesome-ai-creative-production](https://github.com/Serennity007/awesome-ai-creative-production) | ✅ 文件内容 | 按需 / On demand | Bilingual map of agentic video production, code-driven film craft, open generative video/audio models and creative runtimes. 30 entries, live link checks, 9 tests. |
 | [awesome-ai-rules](https://github.com/Serennity007/awesome-ai-rules) | ✅ 文件内容 | 按需 / On demand | 🧠 20 production AI coding rules for Cursor, Claude Code, Kimi Code, Copilot. Copy-paste config. |
 | [awesome-ai-scientists](https://github.com/Serennity007/awesome-ai-scientists) | ✅ 文件内容 | 按需 / On demand | Open autonomous research systems, deep research, scientific benchmarks, skills and domain agents. 30 entries, live link checks, 9 tests. |
 | [awesome-ai-tools-review](https://github.com/Serennity007/awesome-ai-tools-review) | ✅ 文件内容 | 按需 / On demand | Awesome awesome-ai-tools-review collection |
@@ -378,7 +379,7 @@
 
 ## 开发者资源索引
 
-47 个仓库。
+48 个仓库。
 
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
@@ -387,6 +388,7 @@
 | [awesome-cs-fundamentals](https://github.com/Serennity007/awesome-cs-fundamentals) | ✅ 文件内容 | 按需 / On demand | 💻 CS fundamentals · 68 repos, 100 questions, 12-week roadmap. OS, networks, databases, algorithms, system design. Pass the interview, keep the job. |
 | [awesome-dev-tools](https://github.com/Serennity007/awesome-dev-tools) | ✅ 文件内容 | 按需 / On demand | 50+ developer tools organized by category - terminal, editors, AI, productivity, design. |
 | [awesome-developer-games](https://github.com/Serennity007/awesome-developer-games) | ✅ 文件内容 | 按需 / On demand | Awesome awesome-developer-games collection |
+| [awesome-generative-ui](https://github.com/Serennity007/awesome-generative-ui) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to generative UI protocols, agent frontends, design-engineering components and AI design workspaces. 25 entries, live link checks, 9 tests. |
 | [awesome-geo](https://github.com/Serennity007/awesome-geo) | ✅ 文件内容 | 按需 / On demand | The definitive guide to GEO - get your content recommended by AI search engines |
 | [awesome-local-ai](https://github.com/Serennity007/awesome-local-ai) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to local AI runtimes, desktop apps, on-device inference and fine-tuning. 39 entries, live link checks, 9 tests. |
 | [awesome-synthetic-data](https://github.com/Serennity007/awesome-synthetic-data) | ✅ 文件内容 | 按需 / On demand | Bilingual guide to generating, curating, labeling and evaluating synthetic data. 31 entries, live link checks, 9 tests. |

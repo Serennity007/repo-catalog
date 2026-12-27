@@ -542,13 +542,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:31:24Z",
+      "pushed_at": "2026-12-27T03:58:45Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "56a4ce94585e013d918cb7c6d7fe2487cbee62fd",
+        "tree_sha": "d6406e09b00a9c3d13204baf5d896ba504639ff5",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -566,13 +566,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:32:04Z",
+      "pushed_at": "2026-12-27T03:59:11Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "0f28dd24c7308fa4b18e623d63ba89143019af38",
+        "tree_sha": "bc60805d2c2369c2aa538d5c42353ef542833736",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -615,13 +615,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:31:19Z",
+      "pushed_at": "2026-12-27T03:58:40Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "46edd4dd3fc0e99d7de05a20182ca97f4258e6ce",
+        "tree_sha": "2b5af76f849126f13e23ab6dd8b6ba398d477826",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -639,13 +639,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:31:53Z",
+      "pushed_at": "2026-12-27T03:59:02Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "d8c36906701556542984f3bf1653787decf121d0",
+        "tree_sha": "3475015c8a9863de5ae2507e6ddb73027584ed07",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -688,13 +688,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:30:44Z",
+      "pushed_at": "2026-12-27T03:59:08Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "993a98b8f7dd997663ca78cef2f929b211818135",
+        "tree_sha": "7a8c092b64d8ed330c018fdf10c314f6f6f18a09",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -841,6 +841,30 @@
       }
     },
     {
+      "name": "awesome-ai-creative-production",
+      "url": "https://github.com/Serennity007/awesome-ai-creative-production",
+      "description": "Bilingual map of agentic video production, code-driven film craft, open generative video/audio models and creative runtimes. 30 entries, live link checks, 9 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-27T03:58:05Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 11,
+        "tree_sha": "054d3397cb365fd48532776f2a1b3bc46663c9aa",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "scripts/check_links.py",
+          "tests/test_catalog.py"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "awesome-ai-excel",
       "url": "https://github.com/Serennity007/awesome-ai-excel",
       "description": "51 AI tools for Excel, CSV and reports - verified links, free-tier labels, bilingual EN/ZH.",
@@ -957,13 +981,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:31:41Z",
+      "pushed_at": "2026-12-27T03:58:55Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "a715de4244170bd8e2b725f33749ffc54d768d3c",
+        "tree_sha": "0cd78928578012b8e4839ede85d2c6e5ebeca4a0",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -1263,13 +1287,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:32:09Z",
+      "pushed_at": "2026-12-27T03:59:14Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "b3c79cc89b18f5ea0d455c2a694cf3b535f0f590",
+        "tree_sha": "0d6dfc70854b1b9dd9bc12ffc5e6a8d9dfb0e85d",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -1835,6 +1859,30 @@
       }
     },
     {
+      "name": "awesome-generative-ui",
+      "url": "https://github.com/Serennity007/awesome-generative-ui",
+      "description": "Bilingual guide to generative UI protocols, agent frontends, design-engineering components and AI design workspaces. 25 entries, live link checks, 9 tests.",
+      "private": false,
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-27T03:57:54Z",
+      "stars": 0,
+      "language": "Python",
+      "inspection": {
+        "state": "content",
+        "files": 11,
+        "tree_sha": "d8fe7df27123660f22826b67b26c660ba4b8161e",
+        "evidence": [
+          "data/catalog.json",
+          "scripts/build.py",
+          "scripts/check_links.py",
+          "tests/test_catalog.py"
+        ],
+        "readme_path": "README.md"
+      }
+    },
+    {
       "name": "awesome-geo",
       "url": "https://github.com/Serennity007/awesome-geo",
       "description": "The definitive guide to GEO - get your content recommended by AI search engines",
@@ -2177,13 +2225,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:31:38Z",
+      "pushed_at": "2026-12-27T03:58:51Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "91d1e98c2c6cbeb466a16e01d17aa8306e5449d2",
+        "tree_sha": "e888939fbab92c3232fe3db10eee6266a5ca1bc7",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -2220,13 +2268,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:31:30Z",
+      "pushed_at": "2026-12-27T03:58:48Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "be146d0dd3662c2949b3f175d91820f22b335f89",
+        "tree_sha": "729cf7ba9556eef79b9c10ca26a54fa5bfc1b186",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -3222,13 +3270,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:31:47Z",
+      "pushed_at": "2026-12-27T03:58:58Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "0ab10c3ee5228c558f7ba83a46edf68620dc6af2",
+        "tree_sha": "1f914f4ef53af85e2160b915c11d682e52369d1c",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -3385,13 +3433,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:31:59Z",
+      "pushed_at": "2026-12-27T03:59:05Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 11,
-        "tree_sha": "dc6db29b059cb5e3bd39081509bb8be2aced0294",
+        "tree_sha": "bfa1b3d20e4ddfaceef9a5ef5415c5847930c064",
         "evidence": [
           "data/catalog.json",
           "scripts/build.py",
@@ -7065,13 +7113,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:37:23Z",
+      "pushed_at": "2026-12-26T16:21:42Z",
       "stars": 0,
       "language": "Python",
       "inspection": {
         "state": "content",
         "files": 23,
-        "tree_sha": "f68ba9300a6b967060d2c23c2ba4a39eca548e83",
+        "tree_sha": "5f289424387bfe8a45864711f275180861e5cb7b",
         "evidence": [
           "data/featured.json",
           "data/projects.json",
@@ -7183,19 +7231,19 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:33:48Z",
+      "pushed_at": "2026-12-27T03:59:42Z",
       "stars": 2,
-      "language": "Python",
+      "language": "JavaScript",
       "inspection": {
         "state": "content",
-        "files": 22,
-        "tree_sha": "49de50b2cd3f8158d20ece57815ad1033e1d332d",
+        "files": 33,
+        "tree_sha": "78c34c363e814777926ff1432e30e7b397f44f62",
         "evidence": [
           "CONTEXT.md",
+          "assets/card-agent-memory-zh.svg",
           "assets/card-agent-memory.svg",
-          "assets/card-agent-trace.svg",
-          "assets/card-futures.svg",
-          "assets/card-murmurbay.svg"
+          "assets/card-agent-trace-zh.svg",
+          "assets/card-agent-trace.svg"
         ],
         "readme_path": "README.md"
       }
@@ -7208,13 +7256,13 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-26T15:32:20Z",
+      "pushed_at": "2026-12-27T03:59:21Z",
       "stars": 2,
       "language": "HTML",
       "inspection": {
         "state": "content",
         "files": 42,
-        "tree_sha": "b7bc2d6d310b3f86d4b7a25cf24bdb13e0c10bd9",
+        "tree_sha": "b88f84d16fbc16c433dbf8307279492ff3b1571f",
         "evidence": [
           "404.html",
           "assets/featured.css",
