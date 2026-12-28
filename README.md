@@ -6,7 +6,7 @@ Find a tool by task, then browse the complete public repository index.
 
 [Profile](https://github.com/Serennity007) · [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Full index / 全量索引](docs/catalog.md) · [Maintenance / 维护说明](docs/maintenance.md)
 
-> Checked: **2026-12-27 (Asia/Shanghai)** · **378 public repositories** · 133 with files · 3 README guides · 242 placeholders · 0 empty.
+> Checked: **2026-12-28 (Asia/Shanghai)** · **378 public repositories** · 133 with files · 3 README guides · 242 placeholders · 0 empty.
 
 ## Six focus projects
 
@@ -63,14 +63,14 @@ Find a tool by task, then browse the complete public repository index.
 
 | Project / 项目 | Pushed / 推送日期（北京时间） |
 | --- | --- |
+| [awesome-stock-quant-skills](https://github.com/Serennity007/awesome-stock-quant-skills) | 2026-12-28 |
+| [agent-trace](https://github.com/Serennity007/agent-trace) | 2026-12-28 |
 | [Serennity007-portfolio](https://github.com/Serennity007/Serennity007-portfolio) | 2026-12-27 |
 | [awesome-context-engineering](https://github.com/Serennity007/awesome-context-engineering) | 2026-12-27 |
 | [awesome-agent-harnesses](https://github.com/Serennity007/awesome-agent-harnesses) | 2026-12-27 |
 | [awesome-agent-skill-packs](https://github.com/Serennity007/awesome-agent-skill-packs) | 2026-12-27 |
 | [awesome-time-series-foundation-models](https://github.com/Serennity007/awesome-time-series-foundation-models) | 2026-12-27 |
 | [awesome-agent-protocols](https://github.com/Serennity007/awesome-agent-protocols) | 2026-12-27 |
-| [awesome-synthetic-data](https://github.com/Serennity007/awesome-synthetic-data) | 2026-12-27 |
-| [awesome-ai-scientists](https://github.com/Serennity007/awesome-ai-scientists) | 2026-12-27 |
 
 ## Update and verify
 

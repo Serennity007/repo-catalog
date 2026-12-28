@@ -2,7 +2,7 @@
 
 [导航首页](../README.zh-CN.md) · [English](../README.md) · [分类规则与维护](maintenance.md) · [维护优先级](lifecycle.md)
 
-核对日期：2026-12-27（北京时间）。共 378 个公开仓库；在页面内搜索仓库名即可定位。
+核对日期：2026-12-28（北京时间）。共 378 个公开仓库；在页面内搜索仓库名即可定位。
 
 ✅ 含文件内容 · 📖 README 文档库 · 🟡 占位 · ⚪ 空仓库；🔗 Fork · 🪞 自述转载。文件数不代表功能已验证。
 
@@ -526,4 +526,4 @@
 | 仓库 | 内容状态 | 维护优先级 | 说明 |
 | --- | --- | --- | --- |
 | [repo-catalog](https://github.com/Serennity007/repo-catalog) | ✅ 文件内容 | 按需 / On demand | 公开项目导航：353 个仓库、15 个分类，中英文入口、按用途直达工具与 Skills，附公开文件证据和可重跑更新脚本。 |
-| [Serennity007](https://github.com/Serennity007/Serennity007) | ✅ 文件内容 | 按需 / On demand | AI researcher &amp; open-source builder · agent collaboration, safety &amp; developer tools · KSEM (CCF-C) · building MurmurBay |
+| [Serennity007](https://github.com/Serennity007/Serennity007) | ✅ 文件内容 | 按需 / On demand | AI PhD student at a 985 university in Beijing · open-source builder · agent collaboration, safety &amp; developer tools · KSEM (CCF-C) · building MurmurBay |
